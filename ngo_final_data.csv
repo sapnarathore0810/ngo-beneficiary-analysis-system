@@ -1,0 +1,1001 @@
+applicant_id,name,age,gender,district,income,family_size,disability,orphan_status,employment_status,education_level,requested_amount,priority_score
+1,Finn Pandya,57.0,Female,Mumbai,40290.0,6.0,0,0,Employed,College,78136,0
+2,Faris Gandhi,34.0,Female,Thane,43045.0,4.0,0,0,Unemployed,unknown,25554,20
+3,Ekavir Bala,42.0,Male,Mumbai,7650.0,9.0,0,0,Self-Employed,unknown,94694,30
+4,Aadhya Bhat,37.0,Female,Pune,30460.0,3.0,0,0,Self-Employed,Graduate,25880,0
+5,Ethan Ghose,52.0,Female,Mumbai,7434.0,1.0,0,0,unknown,College,42940,20
+6,Jai Pant,29.0,Male,Nagpur,36389.0,8.0,0,1,unknown,Postgraduate,78083,40
+7,Zashil Rai,48.0,Female,Thane,26089.0,3.0,1,0,Self-Employed,Graduate,96616,20
+8,Advika Ben,23.0,Male,Mumbai,20647.0,3.0,1,0,unknown,unknown,38644,20
+9,Lohit Sagar,39.0,Female,Nagpur,30419.0,10.0,0,1,Employed,unknown,64564,40
+10,Ubika Dhawan,38.0,Female,Mumbai,26089.0,9.0,0,1,Unemployed,School,67121,60
+11,Anita Saran,26.0,Male,Mumbai,30815.0,3.0,0,0,Self-Employed,unknown,26146,0
+12,Reva Walla,17.0,Female,Navi Mumbai,10333.0,10.0,1,1,Self-Employed,College,91478,80
+13,Damini Ganesh,18.0,Female,Pune,34576.0,9.0,0,0,unknown,unknown,43526,10
+14,Kai Venkatesh,54.0,Male,Nagpur,26089.0,10.0,1,1,Self-Employed,Graduate,92075,60
+15,Timothy Aurora,48.0,Male,Thane,9454.0,2.0,1,0,Employed,unknown,86348,40
+16,Chakradev Chaudhary,42.0,Female,Nagpur,48211.0,6.0,1,1,Self-Employed,Graduate,45474,50
+17,Kabir Bose,39.0,Female,Mumbai,38093.0,1.0,0,0,Self-Employed,College,51520,0
+18,Yashodhara Sunder,20.0,Male,Mumbai,22567.0,10.0,0,1,unknown,School,49293,40
+19,Lekha Jaggi,45.0,Female,Mumbai,5001.0,2.0,0,0,Employed,Graduate,46612,20
+20,Girindra Shan,43.0,Female,Mumbai,8027.0,10.0,0,1,Self-Employed,unknown,44362,60
+21,Laban Krish,29.0,Male,Navi Mumbai,46577.0,6.0,1,0,unknown,Postgraduate,64196,20
+22,Hritik Lalla,47.0,Female,Mumbai,26356.0,3.0,0,1,Employed,unknown,77496,30
+23,Anirudh Mistry,53.0,Male,Mumbai,22055.0,6.0,0,0,Self-Employed,School,46797,0
+24,Varenya Chander,18.0,Female,Mumbai,36369.0,2.0,0,1,Self-Employed,School,41081,30
+25,Wakeeta Ratta,45.0,Male,Mumbai,46536.0,6.0,0,0,Unemployed,School,21502,20
+26,Tanveer Pingle,36.0,Male,Navi Mumbai,42819.0,8.0,1,0,unknown,College,27633,30
+27,Gabriel Sankaran,39.0,Female,Mumbai,38703.0,10.0,0,1,Employed,unknown,25031,40
+28,Zaitra Rege,40.0,Female,Thane,16720.0,6.0,0,1,unknown,School,79422,30
+29,Ethan Wagle,54.0,Female,Mumbai,36310.0,9.0,1,1,Employed,Postgraduate,59070,60
+30,Nidhi Kakar,47.0,Male,Mumbai,21937.0,3.0,0,0,Unemployed,School,46031,20
+31,Zayan Bir,47.0,Female,Mumbai,31072.0,5.0,1,0,unknown,Graduate,11590,20
+32,Maanav Muni,34.0,Female,Mumbai,26089.0,3.0,1,0,unknown,unknown,77770,20
+33,Jatin Mangat,49.0,Male,Thane,42918.0,4.0,0,0,Self-Employed,unknown,64487,0
+34,Xalak Sachar,19.0,Female,Mumbai,26089.0,3.0,1,1,Employed,Postgraduate,87125,50
+35,Ekta Batra,31.0,Female,Mumbai,26089.0,7.0,1,1,unknown,unknown,35190,60
+36,Bachittar Kara,39.0,Male,Nagpur,38381.0,5.0,1,0,unknown,unknown,19850,20
+37,Dev Arora,58.0,Female,Mumbai,3153.0,10.0,0,0,Unemployed,School,41306,50
+38,Avi Korpal,48.0,Female,Mumbai,37415.0,5.0,0,1,Unemployed,School,83758,50
+39,Dalaja Shankar,45.0,Female,Mumbai,31332.0,9.0,0,0,Employed,College,50681,10
+40,Vasana Babu,54.0,Female,Navi Mumbai,14043.0,5.0,1,1,unknown,unknown,78584,70
+41,Tara Varty,17.0,Female,Mumbai,16629.0,6.0,1,1,Unemployed,Postgraduate,59370,70
+42,Mitesh Guha,24.0,Female,Thane,11394.0,10.0,0,1,Employed,Graduate,11983,60
+43,Nisha Kamdar,47.0,Male,Pune,19211.0,10.0,0,0,Unemployed,College,84413,30
+44,Radhika Anne,50.0,Male,Mumbai,24788.0,5.0,1,1,Employed,Graduate,42458,50
+45,Shravya Thaker,59.0,Female,Mumbai,27805.0,9.0,1,1,unknown,unknown,77461,60
+46,Yatan Natarajan,25.0,Male,Mumbai,36456.0,9.0,1,0,unknown,College,23184,30
+47,Pallavi Raj,22.0,Female,Mumbai,26089.0,10.0,0,1,Employed,School,21526,40
+48,Ojas Parsa,18.0,Male,Mumbai,23454.0,9.0,0,1,Unemployed,Postgraduate,36882,60
+49,Finn Rajagopal,17.0,Female,Mumbai,6746.0,10.0,0,0,unknown,College,73363,30
+50,Indrajit Bhakta,30.0,Male,Thane,0.0,2.0,0,0,unknown,Graduate,18599,20
+51,Rayaan Dara,31.0,Female,Nagpur,46122.0,8.0,0,0,Employed,School,49691,10
+52,Ayush Saraf,53.0,Female,Mumbai,30146.0,10.0,1,0,unknown,College,57851,30
+53,Hemang Padmanabhan,29.0,Male,Mumbai,21995.0,7.0,0,0,Self-Employed,Postgraduate,39713,10
+54,Leela Tata,34.0,Female,Mumbai,17081.0,1.0,0,0,unknown,College,14397,0
+55,Tristan Rattan,28.0,Male,Mumbai,23177.0,10.0,1,0,Self-Employed,unknown,21228,30
+56,Unni Kade,42.0,Female,Mumbai,8833.0,9.0,1,0,unknown,unknown,13452,50
+57,Prisha Kata,26.0,Male,Mumbai,19275.0,1.0,1,0,Self-Employed,College,88636,20
+58,Brijesh Sandal,56.0,Female,Mumbai,26089.0,2.0,0,1,Unemployed,unknown,27365,50
+59,Bhanumati Bhalla,39.0,Male,Mumbai,4606.0,6.0,0,0,Self-Employed,School,67520,20
+60,Nimrat Viswanathan,28.0,Male,Thane,13808.0,8.0,1,0,Employed,Graduate,40499,50
+61,Aadhya Issac,48.0,Male,Thane,7509.0,1.0,1,0,Self-Employed,College,14995,40
+62,Deepa Kata,58.0,Female,Mumbai,29246.0,9.0,0,1,Unemployed,School,40351,60
+63,Unnati Mitter,24.0,Female,Pune,41274.0,4.0,1,1,unknown,unknown,91067,50
+64,Patrick Chatterjee,39.0,Male,Mumbai,9569.0,3.0,1,1,Employed,College,68318,70
+65,Viraj Gala,24.0,Female,Mumbai,24170.0,2.0,1,0,Unemployed,Graduate,50917,40
+66,Edhitha Sandhu,58.0,Male,Mumbai,8003.0,3.0,0,1,Unemployed,Graduate,46303,70
+67,Eta Chahal,20.0,Female,Mumbai,47665.0,9.0,1,0,Self-Employed,College,80665,30
+68,Wishi Pall,40.0,Female,Mumbai,19342.0,7.0,0,0,unknown,Postgraduate,51343,10
+69,Krishna Balay,60.0,Female,Pune,22559.0,3.0,0,0,Unemployed,School,13479,20
+70,Jagdish Banik,21.0,Male,Mumbai,26167.0,4.0,0,1,unknown,Graduate,56207,30
+71,Girik Hans,29.0,Male,Mumbai,9865.0,4.0,1,1,Unemployed,Postgraduate,80783,90
+72,Noah Shukla,42.0,Male,Mumbai,36938.0,5.0,0,0,unknown,unknown,97486,0
+73,Krisha Nori,52.0,Female,Mumbai,9184.0,6.0,0,1,unknown,College,12719,50
+74,Eta Sama,21.0,Female,Pune,21785.0,8.0,0,1,unknown,School,83507,40
+75,Chakrika Bala,39.0,Male,Navi Mumbai,47736.0,3.0,0,1,Self-Employed,unknown,13314,30
+76,Warjas Munshi,45.0,Male,Pune,26089.0,3.0,0,1,Unemployed,unknown,79923,50
+77,Jackson Sekhon,57.0,Female,Navi Mumbai,39385.0,4.0,0,1,unknown,School,32038,30
+78,Aryan Dash,39.0,Female,Navi Mumbai,28392.0,6.0,0,0,Unemployed,Postgraduate,99094,20
+79,Idika Narayan,57.0,Male,Mumbai,16221.0,2.0,1,1,Self-Employed,unknown,21907,50
+80,Chaman Gala,38.0,Male,Mumbai,6391.0,8.0,1,1,Self-Employed,College,86166,80
+81,Yatin Nori,59.0,Female,Pune,13522.0,7.0,1,1,Unemployed,unknown,9396,100
+82,Aarnav Puri,51.0,Male,Pune,14532.0,7.0,0,1,unknown,College,53065,60
+83,Sanaya Kalita,50.0,Female,Navi Mumbai,46437.0,10.0,0,0,Unemployed,unknown,84908,30
+84,Guneet Sen,25.0,Female,Mumbai,28153.0,2.0,0,1,unknown,College,93699,30
+85,Aditya Mody,20.0,Female,Mumbai,6072.0,3.0,0,1,Self-Employed,unknown,82327,50
+86,Eiravati Sanghvi,52.0,Female,Nagpur,19856.0,6.0,0,0,Self-Employed,unknown,76946,0
+87,Vritti Dave,39.0,Male,Thane,19382.0,4.0,0,0,Self-Employed,Postgraduate,87274,0
+88,Xavier Chopra,60.0,Male,Navi Mumbai,20635.0,10.0,1,0,Unemployed,Postgraduate,35377,50
+89,Harshil Chada,25.0,Female,Thane,37321.0,6.0,1,1,Self-Employed,Graduate,22049,50
+90,Ekaraj Rai,55.0,Female,Mumbai,5476.0,3.0,0,0,Employed,Postgraduate,55200,20
+91,Nachiket Hora,36.0,Male,Mumbai,48792.0,10.0,0,0,Self-Employed,Graduate,38955,10
+92,Chasmum Natt,42.0,Male,Nagpur,44205.0,2.0,1,1,Unemployed,Graduate,66630,70
+93,Harsh Gade,58.0,Female,Navi Mumbai,7623.0,9.0,0,0,Self-Employed,School,55200,30
+94,Advay Majumdar,25.0,Female,Thane,16782.0,4.0,1,1,Unemployed,Graduate,73477,70
+95,Kabir Sodhi,52.0,Female,Navi Mumbai,5101.0,6.0,0,0,Self-Employed,Graduate,25571,20
+96,Yadavi Ben,41.0,Male,Pune,30464.0,6.0,1,0,Unemployed,Graduate,89013,40
+97,Nathan Cheema,19.0,Female,Navi Mumbai,49857.0,10.0,1,0,unknown,unknown,22577,30
+98,Saksham Keer,31.0,Female,Mumbai,26089.0,8.0,0,1,Unemployed,Postgraduate,35595,60
+99,Upkaar Purohit,45.0,Female,Mumbai,39880.0,4.0,1,0,Self-Employed,Graduate,13726,20
+100,Ansh Bora,43.0,Female,Navi Mumbai,24955.0,9.0,0,1,Self-Employed,Postgraduate,84909,40
+101,Reva Venkatesh,59.0,Male,Navi Mumbai,18569.0,5.0,1,0,Employed,Postgraduate,68881,20
+102,Vivaan Kalla,55.0,Male,Mumbai,39832.0,1.0,1,1,Employed,Graduate,94760,50
+103,Rushil Pathak,39.0,Female,Mumbai,47236.0,4.0,0,1,unknown,unknown,39926,30
+104,Bachittar Thakur,41.0,Male,Mumbai,26062.0,9.0,1,1,Unemployed,School,24439,80
+105,Upkaar Raju,39.0,Female,Thane,0.0,7.0,1,1,unknown,Graduate,73028,80
+106,Raghav Dhingra,42.0,Female,Thane,47648.0,4.0,0,1,Unemployed,School,43649,50
+107,Aarini Kuruvilla,33.0,Male,Mumbai,32436.0,2.0,1,1,Employed,Postgraduate,29148,50
+108,Ekaraj Kota,44.0,Female,Thane,26089.0,7.0,0,0,Employed,Graduate,41189,10
+109,Xalak Raju,35.0,Female,Nagpur,26089.0,7.0,0,0,unknown,Graduate,90258,10
+110,Samar Lala,39.0,Female,Mumbai,14778.0,9.0,1,0,Unemployed,School,80563,70
+111,Liam Nanda,40.0,Female,Thane,32764.0,5.0,1,0,Unemployed,College,23963,40
+112,Megha Anand,54.0,Male,Thane,26089.0,1.0,1,0,Self-Employed,unknown,18495,20
+113,Madhavi Kara,36.0,Female,Mumbai,39149.0,9.0,0,1,Unemployed,School,51555,60
+114,Vasana Pillai,37.0,Male,Nagpur,40776.0,10.0,0,1,Self-Employed,School,58005,40
+115,Upkaar Yohannan,56.0,Female,Mumbai,38031.0,4.0,0,1,unknown,unknown,87655,30
+116,Sathvik Brar,49.0,Female,Mumbai,47470.0,3.0,1,1,unknown,Graduate,13325,50
+117,Gaurika Banerjee,31.0,Male,Navi Mumbai,26089.0,8.0,0,0,unknown,Postgraduate,94741,10
+118,Ira Desai,46.0,Female,Mumbai,15226.0,10.0,1,0,Self-Employed,Graduate,14117,30
+119,Patrick Dada,24.0,Male,Mumbai,8884.0,3.0,0,1,Self-Employed,College,42886,50
+120,Chaaya Rana,46.0,Female,Mumbai,26089.0,6.0,0,1,Self-Employed,Postgraduate,7967,30
+121,Eta Narang,48.0,Female,Mumbai,49585.0,8.0,1,0,Employed,unknown,14081,30
+122,Rishi Dora,33.0,Female,Nagpur,22835.0,7.0,1,1,Unemployed,College,99850,80
+123,Guneet Bhatia,38.0,Male,Thane,41610.0,4.0,1,1,unknown,unknown,24030,50
+124,Samesh Sampath,39.0,Female,Mumbai,44148.0,10.0,0,1,Employed,School,96479,40
+125,Jhalak Rao,26.0,Female,Mumbai,48502.0,4.0,0,1,unknown,College,31548,30
+126,Logan Chakraborty,47.0,Female,Nagpur,46021.0,2.0,1,0,Self-Employed,Graduate,79235,20
+127,Janani Ravi,48.0,Female,Mumbai,39513.0,4.0,0,0,unknown,unknown,57174,0
+128,Yahvi Mitter,48.0,Female,Thane,5639.0,4.0,0,1,Unemployed,unknown,43437,70
+129,Vedhika Mital,53.0,Female,Mumbai,19149.0,3.0,0,1,Employed,College,78805,30
+130,Hredhaan Krish,24.0,Male,Mumbai,30913.0,7.0,0,0,Self-Employed,unknown,77820,10
+131,Jagdish Malhotra,23.0,Male,Mumbai,32792.0,1.0,1,0,Unemployed,Graduate,84045,40
+132,Ubika Deshmukh,19.0,Female,Mumbai,29042.0,4.0,0,0,Employed,unknown,67668,0
+133,Bahadurjit Munshi,50.0,Male,Thane,21493.0,6.0,0,1,Unemployed,Graduate,29536,50
+134,Jonathan Dhawan,32.0,Female,Nagpur,26089.0,8.0,1,0,Self-Employed,School,86046,30
+135,Kiaan Walla,44.0,Male,Thane,3746.0,4.0,0,0,unknown,Postgraduate,42972,20
+136,Sathvik Rau,18.0,Male,Mumbai,37131.0,6.0,1,0,Unemployed,unknown,22954,40
+137,Vedhika Vig,43.0,Female,Pune,10571.0,9.0,1,0,Employed,School,38263,50
+138,Shivansh Jain,39.0,Female,Mumbai,33812.0,0.0,1,1,Unemployed,unknown,47239,70
+139,Harsh Mital,22.0,Female,Mumbai,49837.0,1.0,1,1,Unemployed,College,6650,70
+140,Aarini Shan,51.0,Male,Pune,4580.0,7.0,1,0,unknown,unknown,35064,50
+141,Omaja Gokhale,50.0,Male,Thane,26089.0,10.0,1,1,Unemployed,College,91904,80
+142,Ganga Sankar,51.0,Female,Nagpur,25573.0,7.0,0,0,unknown,unknown,23097,10
+143,Aarna Raja,58.0,Male,Thane,0.0,9.0,0,1,Unemployed,College,97945,80
+144,Karan Narain,39.0,Male,Mumbai,22573.0,5.0,0,0,Employed,Graduate,62002,0
+145,Ucchal Kale,22.0,Female,Thane,34828.0,10.0,0,1,Unemployed,unknown,37886,60
+146,Yachana Kala,57.0,Female,Navi Mumbai,24333.0,3.0,0,0,Unemployed,College,45573,20
+147,Ronith Sant,20.0,Female,Mumbai,41685.0,6.0,0,1,unknown,Graduate,7569,30
+148,Qushi Sahota,46.0,Female,Thane,34465.0,6.0,1,0,unknown,Graduate,29158,20
+149,Rushil Rege,46.0,Male,Mumbai,26089.0,6.0,0,1,Unemployed,College,50015,50
+150,Aditya Narasimhan,37.0,Female,Pune,31618.0,5.0,1,0,unknown,unknown,79049,20
+151,Vaishnavi Sarin,29.0,Male,Mumbai,3406.0,2.0,0,1,unknown,unknown,73114,50
+152,Jhalak Chokshi,49.0,Female,Navi Mumbai,45709.0,1.0,0,0,Unemployed,unknown,27832,20
+153,Aisha##,26.0,Male,Mumbai,26089.0,4.0,0,1,unknown,School,91625,30
+154,William Mann,39.0,Female,Thane,14801.0,2.0,1,0,Employed,Postgraduate,12409,40
+155,Ekaraj Sankar,46.0,Female,Nagpur,30128.0,7.0,0,1,Self-Employed,College,79591,40
+156,Vrishti Bassi,30.0,Male,Thane,36531.0,9.0,0,0,Self-Employed,unknown,39349,10
+157,Inaya Sibal,55.0,Male,Mumbai,27191.0,3.0,0,1,Self-Employed,Graduate,69857,30
+158,Dakshesh Singhal,40.0,Female,Navi Mumbai,37798.0,1.0,0,0,Employed,unknown,76148,0
+159,Rishi Lad,52.0,Male,Navi Mumbai,43765.0,2.0,0,0,unknown,Graduate,73410,0
+160,Hiral Biswas,59.0,Female,Thane,28588.0,1.0,0,0,Self-Employed,unknown,24645,0
+161,Pushti Chaudhary,32.0,Female,Mumbai,4415.0,7.0,1,1,Self-Employed,unknown,82079,80
+162,Tara Hans,19.0,Female,Thane,17376.0,3.0,1,0,Employed,College,14503,20
+163,Dakshesh Bains,54.0,Female,Mumbai,33091.0,5.0,1,1,Self-Employed,Graduate,43845,50
+164,Hamsini Chad,37.0,Female,Thane,26089.0,4.0,1,1,unknown,Graduate,56813,50
+165,Rachit Nigam,55.0,Male,Mumbai,41432.0,7.0,1,1,Self-Employed,College,10815,60
+166,Warinder Desai,54.0,Female,Mumbai,32729.0,10.0,1,0,Unemployed,unknown,11985,50
+167,Frado Boase,43.0,Female,Mumbai,30507.0,9.0,0,1,Employed,unknown,26118,40
+168,Yatin Bava,20.0,Female,Nagpur,39198.0,4.0,1,1,Unemployed,College,94280,70
+169,Urvi Natarajan,31.0,Female,Nagpur,42107.0,1.0,0,0,unknown,Postgraduate,55031,0
+170,Dayita Prasad,55.0,Male,Pune,49918.0,1.0,0,0,Unemployed,unknown,22354,20
+171,Aisha##,38.0,Male,Mumbai,16815.0,5.0,0,0,Self-Employed,College,87811,0
+172,Zayan Sood,22.0,Female,Nagpur,34437.0,4.0,1,0,Employed,unknown,31448,20
+173,Qushi Chhabra,57.0,Female,Nagpur,13437.0,7.0,0,1,Employed,College,88480,60
+174,Yahvi Subramanian,34.0,Male,Mumbai,39093.0,6.0,1,1,Self-Employed,Graduate,11261,50
+175,Vaishnavi Balay,54.0,Female,Mumbai,14886.0,1.0,0,0,Unemployed,unknown,94004,40
+176,Ayaan Char,36.0,Female,Pune,21050.0,3.0,0,0,Employed,College,77715,0
+177,Anita Jha,42.0,Female,Thane,28519.0,4.0,1,0,Unemployed,School,59610,40
+178,Omisha Banerjee,26.0,Male,Mumbai,39897.0,9.0,0,0,Unemployed,College,53748,30
+179,Vasana Bakshi,44.0,Female,Mumbai,44974.0,1.0,1,1,Unemployed,School,82764,70
+180,Baljiwan Chaudhari,34.0,Male,Navi Mumbai,6453.0,5.0,1,0,Employed,Graduate,40115,40
+181,Krisha Ram,39.0,Female,Navi Mumbai,48716.0,4.0,0,0,Self-Employed,School,65683,0
+182,Upma Batra,19.0,Female,Navi Mumbai,7570.0,1.0,0,0,unknown,College,27773,20
+183,Tamanna Madan,52.0,Female,Mumbai,26089.0,6.0,1,1,Employed,unknown,52762,50
+184,Ishwar Nigam,20.0,Female,Mumbai,34665.0,4.0,1,1,Unemployed,School,78695,70
+185,Zilmil Tailor,36.0,Male,Mumbai,3408.0,2.0,0,1,Self-Employed,Postgraduate,58279,50
+186,Ekavir Hayer,46.0,Female,Mumbai,27336.0,8.0,1,0,Employed,School,78630,30
+187,Teerth Divan,39.0,Female,Mumbai,47859.0,3.0,1,1,unknown,Postgraduate,83494,50
+188,Yadavi Deshmukh,54.0,Female,Mumbai,8735.0,9.0,1,0,unknown,Graduate,77146,50
+189,Kamya Nagy,17.0,Female,Navi Mumbai,37638.0,10.0,0,1,Employed,unknown,98314,40
+190,Ira Singhal,22.0,Female,Navi Mumbai,26674.0,4.0,0,1,Unemployed,Graduate,75920,50
+191,Sathvik Kala,58.0,Female,Nagpur,26399.0,10.0,1,0,Self-Employed,unknown,34273,30
+192,Vrinda Kara,20.0,Female,Mumbai,25658.0,8.0,0,1,Self-Employed,unknown,85828,40
+193,Sara Peri,31.0,Female,Mumbai,19708.0,6.0,1,0,unknown,unknown,40241,20
+194,Ranveer Ahuja,33.0,Male,Thane,31677.0,10.0,1,1,Unemployed,School,44877,80
+195,Jackson Singh,57.0,Male,Nagpur,31257.0,8.0,1,0,Unemployed,Graduate,87258,50
+196,Banjeet Bhagat,22.0,Male,Mumbai,49661.0,4.0,1,0,unknown,School,8261,20
+197,Yauvani Shroff,56.0,Male,Mumbai,16066.0,1.0,1,0,Unemployed,Postgraduate,63361,40
+198,Gagan Chhabra,39.0,Female,Mumbai,48908.0,4.0,1,1,Employed,Postgraduate,37662,50
+199,Vamakshi Bhatti,39.0,Male,Mumbai,33937.0,5.0,0,0,Employed,College,8358,0
+200,Amol Lata,5.0,Female,Mumbai,49669.0,6.0,1,1,unknown,Postgraduate,63526,50
+201,Omkaar Wadhwa,44.0,Female,Mumbai,30265.0,3.0,1,0,unknown,Postgraduate,28352,20
+202,Jagdish Virk,17.0,Female,Mumbai,23964.0,7.0,0,0,Self-Employed,Postgraduate,67262,10
+203,Yashoda Garg,56.0,Male,Thane,12911.0,5.0,0,1,Unemployed,College,11085,70
+204,Tanveer Arora,37.0,Female,Thane,37910.0,1.0,0,0,Self-Employed,School,20888,0
+205,Akshay Nath,37.0,Female,Mumbai,19633.0,2.0,1,0,unknown,unknown,50593,20
+206,Widisha Pai,47.0,Female,Mumbai,28038.0,4.0,0,1,Unemployed,Graduate,77434,50
+207,Ojas Solanki,53.0,Female,Mumbai,41302.0,10.0,0,1,Employed,School,23856,40
+208,Radha Anne,40.0,Male,Mumbai,26089.0,2.0,1,0,Unemployed,College,18023,40
+209,Nikita Yadav,43.0,Female,Mumbai,40268.0,3.0,1,0,Self-Employed,School,18649,20
+210,Abhiram Sathe,38.0,Female,Thane,35941.0,9.0,1,1,Employed,unknown,9865,60
+211,Tara Chander,23.0,Female,Mumbai,42202.0,8.0,1,1,unknown,College,62928,60
+212,Wyatt Randhawa,59.0,Female,Mumbai,40459.0,10.0,1,0,Self-Employed,College,36268,30
+213,Jatin Ahuja,39.0,Female,Mumbai,15987.0,10.0,1,1,Self-Employed,School,67344,60
+214,Advik Chada,47.0,Male,Thane,30186.0,4.0,1,1,unknown,College,39364,50
+215,Libni Pathak,29.0,Male,Mumbai,42149.0,9.0,1,1,unknown,Graduate,64768,60
+216,Eshana Prabhakar,53.0,Female,Mumbai,31934.0,3.0,1,0,Employed,Postgraduate,31486,20
+217,Isha Borra,53.0,Female,Mumbai,48625.0,9.0,1,1,Self-Employed,Postgraduate,57629,60
+218,Avi Pant,47.0,Female,Thane,41260.0,10.0,0,0,Unemployed,School,82760,30
+219,Agastya Chopra,56.0,Male,Mumbai,7097.0,6.0,1,0,Unemployed,College,18437,60
+220,Pranav Srinivasan,39.0,Female,Mumbai,33547.0,3.0,1,1,Employed,unknown,44895,50
+221,Ladli Kala,21.0,Female,Mumbai,9105.0,10.0,0,1,Employed,unknown,80721,60
+222,Tanveer Choudhury,29.0,Male,Thane,26089.0,5.0,1,1,unknown,School,84182,50
+223,Hema Sama,46.0,Female,Mumbai,7785.0,5.0,1,0,Employed,unknown,92439,40
+224,Balhaar Pingle,54.0,Male,Thane,28906.0,6.0,0,0,Employed,College,83132,0
+225,Raghav Ramaswamy,26.0,Female,Mumbai,27567.0,1.0,0,0,Employed,unknown,7236,0
+226,Tanvi Vasa,53.0,Female,Thane,26089.0,7.0,0,0,unknown,School,25223,10
+227,Madhav Bahl,34.0,Female,Thane,39366.0,10.0,0,1,Unemployed,unknown,71294,60
+228,Ubika Chandra,45.0,Male,Nagpur,15206.0,6.0,0,0,Employed,School,97275,0
+229,Ekta Mammen,53.0,Female,Mumbai,45050.0,7.0,1,0,Employed,Graduate,87724,30
+230,Daksh Pathak,26.0,Male,Mumbai,30860.0,2.0,0,1,unknown,Graduate,15486,30
+231,Guneet Chaudhari,20.0,Male,Mumbai,32928.0,7.0,1,0,unknown,Graduate,23223,30
+232,Jeet Biswas,29.0,Male,Navi Mumbai,3254.0,9.0,0,1,Employed,College,41512,60
+233,Deepa Jhaveri,60.0,Female,Pune,3394.0,2.0,0,0,Unemployed,School,66817,40
+234,Faraj Kapadia,55.0,Female,Thane,20107.0,2.0,1,0,Employed,College,9523,20
+235,Zashil Apte,39.0,Female,Nagpur,9028.0,10.0,1,0,unknown,Postgraduate,43689,50
+236,Jonathan Sarma,53.0,Female,Mumbai,40836.0,9.0,1,0,Self-Employed,School,90027,30
+237,Triya Dasgupta,20.0,Female,Navi Mumbai,45347.0,7.0,1,0,Unemployed,College,76212,50
+238,Hiral Dhar,46.0,Female,Mumbai,49471.0,2.0,0,1,Employed,School,13236,30
+239,Eshana Bhatnagar,31.0,Female,Thane,10753.0,3.0,0,1,Self-Employed,School,77630,50
+240,Lavanya Ahuja,60.0,Female,Navi Mumbai,26089.0,8.0,0,0,Employed,School,61619,10
+241,Amaira Yadav,44.0,Female,Mumbai,26659.0,3.0,0,1,Self-Employed,School,38206,30
+242,Amara Ben,26.0,Male,Mumbai,38542.0,3.0,0,1,Unemployed,School,77691,50
+243,Ekapad Prakash,50.0,Male,Mumbai,26089.0,9.0,0,1,Self-Employed,Postgraduate,49902,40
+244,Ryan Bala,40.0,Female,Nagpur,24159.0,6.0,1,1,unknown,School,44820,50
+245,Lakshmi Dixit,30.0,Female,Mumbai,22321.0,6.0,1,1,Unemployed,College,68906,70
+246,Nimrat Zacharia,49.0,Male,Mumbai,10638.0,1.0,0,1,Employed,School,59743,50
+247,Omya Hans,40.0,Female,Mumbai,37545.0,4.0,0,1,unknown,Postgraduate,17079,30
+248,Priya%%%,41.0,Male,Nagpur,34009.0,7.0,1,0,Unemployed,Postgraduate,26093,50
+249,Naveen Sengupta,29.0,Male,Mumbai,45308.0,10.0,0,1,unknown,unknown,29832,40
+250,Dakshesh Dar,28.0,Male,Mumbai,14566.0,9.0,1,1,Employed,Postgraduate,87724,80
+251,Varsha Bawa,32.0,Female,Pune,47374.0,5.0,0,1,unknown,unknown,19000,30
+252,Samarth Uppal,22.0,Female,Mumbai,6799.0,8.0,0,1,Unemployed,School,72553,80
+253,Farhan Gola,37.0,Female,Mumbai,4691.0,7.0,1,1,Employed,School,79597,80
+254,Charvi Sandal,38.0,Female,Pune,5330.0,3.0,0,0,Employed,Postgraduate,47843,20
+255,Gavin Dhar,33.0,Male,Pune,8783.0,4.0,1,0,Unemployed,School,86501,60
+256,Ayaan Reddy,40.0,Female,Nagpur,45125.0,6.0,0,1,unknown,Postgraduate,42518,30
+257,Sarthak Palla,17.0,Female,Mumbai,4051.0,5.0,0,0,Unemployed,unknown,74067,40
+258,Lavanya Nagarajan,39.0,Male,Navi Mumbai,34111.0,1.0,1,0,Employed,College,50039,20
+259,Naveen Rajagopalan,31.0,Male,Thane,18308.0,9.0,0,1,Unemployed,Postgraduate,67621,60
+260,Anya Nazareth,51.0,Female,Mumbai,38909.0,9.0,1,1,Self-Employed,School,65037,60
+261,Vivaan Saraf,50.0,Male,Pune,3692.0,4.0,1,1,Self-Employed,Graduate,22300,70
+262,Gagan Muni,47.0,Female,Nagpur,38979.0,10.0,0,0,unknown,Graduate,66640,10
+263,Zilmil Narang,50.0,Female,Nagpur,26089.0,8.0,0,0,Self-Employed,Postgraduate,89554,10
+264,Dalaja Maharaj,35.0,Female,Mumbai,16130.0,3.0,0,1,unknown,School,91799,30
+265,Nachiket Mital,51.0,Female,Mumbai,26089.0,1.0,1,0,unknown,College,25204,20
+266,Deepa Jayaraman,53.0,Female,Thane,18583.0,2.0,1,1,Employed,Graduate,97387,50
+267,Hamsini Nayak,39.0,Male,Mumbai,35885.0,6.0,1,1,unknown,College,39281,50
+268,Darpan Soni,56.0,Female,Mumbai,45931.0,9.0,0,1,Self-Employed,Graduate,85759,40
+269,Vincent Sinha,56.0,Male,Thane,13448.0,8.0,1,0,Unemployed,unknown,18702,70
+270,Christopher Nayak,39.0,Male,Mumbai,23438.0,1.0,1,1,Self-Employed,School,13894,50
+271,Reyansh Atwal,39.0,Male,Mumbai,14131.0,1.0,0,1,unknown,Postgraduate,69983,50
+272,Chaaya Date,55.0,Female,Mumbai,11388.0,8.0,0,0,unknown,College,49776,30
+273,Tanmayi Dave,34.0,Female,Mumbai,49795.0,0.0,1,0,unknown,Postgraduate,25524,20
+274,Advik Kala,37.0,Male,Mumbai,11296.0,5.0,0,1,Self-Employed,College,66854,50
+275,Lopa Johal,19.0,Female,Mumbai,20138.0,9.0,1,1,Employed,Postgraduate,58288,60
+276,Faris Chacko,33.0,Male,Mumbai,14041.0,6.0,1,1,Unemployed,Postgraduate,7686,90
+277,Kritika Tella,33.0,Female,Mumbai,44875.0,4.0,0,1,Unemployed,School,41122,50
+278,Qadim Contractor,51.0,Male,Mumbai,24478.0,10.0,0,0,Unemployed,unknown,29213,30
+279,Anusha Tata,42.0,Female,Mumbai,36068.0,6.0,0,0,unknown,Graduate,76414,0
+280,Neel Gokhale,53.0,Female,Nagpur,45287.0,3.0,0,1,Unemployed,Graduate,81711,50
+281,Faras Ray,45.0,Female,Thane,43928.0,9.0,1,1,unknown,College,25045,60
+282,Waida Palla,49.0,Male,Mumbai,23328.0,6.0,0,1,unknown,unknown,16944,30
+283,Wriddhish Goswami,59.0,Female,Mumbai,11231.0,3.0,1,1,Unemployed,College,91321,90
+284,Triya Deshmukh,30.0,Female,Navi Mumbai,37674.0,2.0,1,0,Employed,School,41930,20
+285,Madhav Ahuja,58.0,Male,Mumbai,8347.0,9.0,1,0,Unemployed,unknown,66241,70
+286,Azaan Pradhan,18.0,Male,Thane,26089.0,4.0,1,1,Unemployed,Graduate,77711,70
+287,Harini Ray,35.0,Female,Thane,17565.0,5.0,1,0,unknown,Postgraduate,6517,20
+288,Hema Lata,53.0,Female,Mumbai,29928.0,6.0,1,0,Self-Employed,Postgraduate,95476,20
+289,Faqid Sant,27.0,Female,Mumbai,4519.0,2.0,0,1,Unemployed,Postgraduate,44132,70
+290,Kalpit Sharma,39.0,Female,Pune,48876.0,4.0,1,0,Employed,Graduate,12579,20
+291,Vedhika Garg,32.0,Male,Pune,19986.0,1.0,0,1,Employed,School,77325,30
+292,Bhavini Brahmbhatt,38.0,Female,Thane,6037.0,4.0,0,0,Employed,unknown,85935,20
+293,Adweta Agrawal,36.0,Female,Mumbai,16404.0,1.0,1,1,Employed,Postgraduate,39088,50
+294,Anamika Padmanabhan,51.0,Female,Nagpur,49670.0,5.0,1,0,unknown,unknown,98854,20
+295,Ishaan Rao,19.0,Female,Thane,24479.0,10.0,1,1,unknown,unknown,25804,60
+296,Oni Varughese,40.0,Female,Mumbai,36281.0,6.0,0,1,unknown,College,8080,30
+297,Diya Shankar,59.0,Male,Nagpur,26089.0,9.0,0,0,Unemployed,School,21095,30
+298,Vansha Khatri,53.0,Female,Nagpur,26089.0,3.0,1,0,unknown,Postgraduate,31903,20
+299,Amrita Magar,22.0,Female,Thane,40099.0,5.0,1,0,unknown,College,42634,20
+300,Indira Kar,34.0,Female,Mumbai,34968.0,7.0,1,1,Employed,Graduate,62242,60
+301,Rahul@123,24.0,Male,Thane,21188.0,5.0,0,0,unknown,College,70249,0
+302,Mekhala Sachdev,20.0,Male,Mumbai,21120.0,3.0,1,1,Employed,School,93852,50
+303,Vihaan Chander,28.0,Male,Mumbai,28648.0,6.0,0,1,Unemployed,College,52031,50
+304,Jai Hayre,33.0,Male,Thane,27777.0,3.0,1,0,Self-Employed,unknown,5517,20
+305,Peter Bhatt,17.0,Female,Thane,22531.0,2.0,0,0,unknown,unknown,36540,0
+306,Hema Nazareth,23.0,Female,Mumbai,41858.0,7.0,0,0,Employed,College,36208,10
+307,Zayan Sarin,39.0,Female,Pune,23514.0,9.0,0,1,Unemployed,unknown,90051,60
+308,Logan Puri,36.0,Male,Thane,35064.0,9.0,1,1,Self-Employed,Postgraduate,59257,60
+309,Azaan Andra,45.0,Male,Thane,26089.0,2.0,0,0,Unemployed,School,41100,20
+310,Farhan Prashad,27.0,Male,Navi Mumbai,38929.0,8.0,1,1,unknown,Graduate,68985,60
+311,Onkar D’Alia,33.0,Male,Mumbai,46126.0,9.0,1,1,Employed,unknown,44276,60
+312,Oliver Maharaj,28.0,Male,Mumbai,19459.0,5.0,0,0,unknown,Postgraduate,87877,0
+313,Owen Din,57.0,Female,Navi Mumbai,30694.0,10.0,0,1,Unemployed,Graduate,37871,60
+314,Vrishti Randhawa,20.0,Female,Pune,41952.0,7.0,1,1,unknown,School,18387,60
+315,Tristan Ben,54.0,Female,Nagpur,39740.0,7.0,0,0,Unemployed,School,96129,30
+316,Kalpit Tank,59.0,Female,Mumbai,28076.0,1.0,1,1,Unemployed,Graduate,38228,70
+317,Adya Kurian,28.0,Female,Mumbai,49065.0,1.0,0,0,Unemployed,College,38235,20
+318,Wriddhish Parsa,42.0,Male,Thane,17833.0,3.0,0,1,Employed,Graduate,47070,30
+319,Banjeet Kannan,58.0,Male,Mumbai,26089.0,6.0,1,0,Self-Employed,unknown,50444,20
+320,Azad Wable,48.0,Female,Navi Mumbai,26089.0,6.0,0,0,unknown,Postgraduate,71850,0
+321,Shivansh Tailor,54.0,Female,Thane,48910.0,10.0,0,1,Unemployed,unknown,6537,60
+322,Ubika Sura,39.0,Female,Navi Mumbai,27461.0,4.0,1,0,unknown,School,75321,20
+323,Daksha Babu,57.0,Female,Mumbai,43831.0,1.0,1,0,Employed,unknown,41572,20
+324,Bachittar Yogi,39.0,Male,Mumbai,26760.0,3.0,0,0,Employed,College,81175,0
+325,Ayush Morar,30.0,Female,Thane,9198.0,8.0,0,0,unknown,Postgraduate,64888,30
+326,Robert D’Alia,25.0,Female,Mumbai,7269.0,2.0,1,1,Employed,Postgraduate,76582,70
+327,Alexander Lal,35.0,Female,Mumbai,35260.0,3.0,0,1,Unemployed,unknown,37529,50
+328,Advaith Gaba,29.0,Male,Pune,24054.0,4.0,1,1,Unemployed,College,85249,70
+329,Sudiksha Atwal,47.0,Male,Thane,31886.0,8.0,1,0,Unemployed,Postgraduate,99229,50
+330,Chanchal Amble,18.0,Female,Thane,25694.0,10.0,1,0,unknown,unknown,25486,30
+331,Yash Raj,50.0,Female,Mumbai,37492.0,9.0,1,1,unknown,Graduate,97177,60
+332,Ishita Barad,23.0,Female,Thane,34253.0,7.0,1,1,unknown,College,61197,60
+333,Dev Ahluwalia,53.0,Male,Mumbai,30417.0,5.0,0,0,Employed,unknown,27543,0
+334,Anika Raj,38.0,Male,Mumbai,26089.0,3.0,1,1,Self-Employed,College,93920,50
+335,Rachana Chaudhuri,21.0,Female,Nagpur,44060.0,2.0,1,1,Unemployed,School,42953,70
+336,Lakshit Shenoy,57.0,Female,Mumbai,25704.0,9.0,1,0,unknown,Graduate,85127,30
+337,Nandini Kadakia,43.0,Female,Mumbai,38497.0,5.0,0,1,Self-Employed,Postgraduate,75025,30
+338,Logan Nanda,39.0,Female,Navi Mumbai,38248.0,2.0,0,1,Employed,unknown,71046,30
+339,Lekha Saha,35.0,Female,Thane,6300.0,5.0,0,1,Unemployed,School,75984,70
+340,Urvi Virk,29.0,Male,Nagpur,28575.0,7.0,1,0,Self-Employed,unknown,16727,30
+341,Dipta Sinha,52.0,Female,Thane,14778.0,10.0,0,0,Employed,School,41252,30
+342,Umang Basu,24.0,Female,Mumbai,26089.0,3.0,0,1,unknown,School,78971,30
+343,Kala Rattan,22.0,Female,Mumbai,42809.0,1.0,0,0,unknown,Postgraduate,32209,0
+344,Aradhana Biswas,19.0,Female,Thane,26089.0,10.0,0,0,unknown,College,27095,10
+345,Pavani Suresh,21.0,Male,Mumbai,36207.0,1.0,1,1,Employed,Graduate,73658,50
+346,Kamala Doshi,60.0,Female,Mumbai,26089.0,1.0,0,1,unknown,unknown,72481,30
+347,Mitali Ahuja,46.0,Male,Mumbai,8045.0,6.0,0,1,Employed,unknown,98346,50
+348,Anamika Mukherjee,33.0,Female,Mumbai,16009.0,10.0,0,0,Unemployed,College,77041,30
+349,Yutika Amble,38.0,Male,Mumbai,26089.0,3.0,0,0,Unemployed,School,36453,20
+350,Madhavi Kumar,33.0,Male,Mumbai,3784.0,5.0,1,1,Self-Employed,Postgraduate,63622,70
+351,Chasmum Rajan,49.0,Male,Mumbai,8036.0,3.0,1,0,unknown,unknown,97385,40
+352,Sachi Varkey,60.0,Female,Mumbai,11276.0,2.0,1,1,unknown,unknown,78158,70
+353,Jagat Deshmukh,50.0,Male,Mumbai,48050.0,6.0,0,0,Employed,Graduate,18712,0
+354,Tara Gour,18.0,Male,Mumbai,26089.0,6.0,1,0,Employed,unknown,48395,20
+355,Teerth Saha,45.0,Female,Nagpur,29192.0,5.0,1,1,Unemployed,College,98583,70
+356,Chatura Ghosh,48.0,Male,Pune,42029.0,1.0,0,0,Unemployed,College,13770,20
+357,Turvi Sheth,23.0,Male,Mumbai,49778.0,6.0,1,1,unknown,Graduate,11095,50
+358,Bhavna Madan,47.0,Male,Navi Mumbai,17153.0,8.0,0,1,Unemployed,Postgraduate,6232,60
+359,Avi Padmanabhan,35.0,Female,Mumbai,37942.0,10.0,0,0,Self-Employed,unknown,64989,10
+360,Kalpit Merchant,42.0,Female,Nagpur,36475.0,1.0,0,1,unknown,Graduate,89448,30
+361,Ladli Chakrabarti,35.0,Female,Mumbai,17261.0,4.0,1,1,Employed,School,50875,50
+362,Aachal Bhat,47.0,Male,Mumbai,36194.0,2.0,0,0,Unemployed,College,53764,20
+363,Fitan Sule,39.0,Male,Nagpur,29256.0,7.0,0,0,unknown,School,39430,10
+364,Balendra Chand,58.0,Female,Thane,35686.0,5.0,0,0,unknown,unknown,92478,0
+365,Bhavya Sama,30.0,Female,Thane,13434.0,5.0,0,0,Employed,Postgraduate,46211,20
+366,Vedant Narang,50.0,Female,Navi Mumbai,47836.0,5.0,0,0,Unemployed,unknown,84880,20
+367,Charvi Hegde,44.0,Female,Navi Mumbai,43760.0,6.0,1,1,unknown,School,82202,50
+368,Lakshmi Kakar,25.0,Male,Pune,39572.0,3.0,0,1,Unemployed,College,35903,50
+369,Vritti Kamdar,47.0,Female,Thane,26089.0,9.0,0,1,Self-Employed,unknown,77721,40
+370,Lila Bhandari,48.0,Female,Mumbai,39392.0,2.0,1,1,Employed,Postgraduate,29954,50
+371,Unni Sinha,22.0,Female,Pune,7406.0,2.0,0,0,Employed,Graduate,17691,20
+372,Libni Sant,24.0,Female,Nagpur,49992.0,9.0,1,1,Self-Employed,Graduate,10622,60
+373,Varsha Rao,23.0,Female,Mumbai,29324.0,8.0,1,0,unknown,School,13479,30
+374,Jeremiah Kata,39.0,Male,Mumbai,25572.0,5.0,1,0,Self-Employed,unknown,33394,20
+375,Madhav Wali,58.0,Female,Thane,26089.0,4.0,0,0,Unemployed,School,17116,20
+376,Yagnesh Prashad,39.0,Male,Thane,29788.0,6.0,1,1,Employed,Graduate,52698,50
+377,Liam Sankar,18.0,Female,Pune,26089.0,7.0,0,0,Unemployed,School,50411,30
+378,Bakhshi Bala,29.0,Male,Pune,32751.0,3.0,1,0,Employed,College,16796,20
+379,Vansha Keer,20.0,Female,Pune,9283.0,6.0,0,1,Self-Employed,unknown,61349,50
+380,Dakshesh Dhar,39.0,Female,Mumbai,26089.0,9.0,0,1,unknown,Graduate,28062,40
+381,Raagini Guha,35.0,Female,Mumbai,19675.0,1.0,1,1,unknown,College,18325,50
+382,Omaja Grover,20.0,Female,Mumbai,20901.0,3.0,1,0,Unemployed,unknown,16096,40
+383,Yatin Kala,48.0,Female,Mumbai,34604.0,10.0,1,1,Self-Employed,Postgraduate,29182,60
+384,Ubika Wable,44.0,Male,Mumbai,24772.0,8.0,0,1,Self-Employed,School,24177,40
+385,Priya%%%,22.0,Female,Thane,14884.0,6.0,1,0,Unemployed,Graduate,64869,60
+386,Nachiket Iyengar,31.0,Female,Pune,39281.0,3.0,0,1,Employed,Graduate,84671,30
+387,Qushi Badami,40.0,Female,Navi Mumbai,26089.0,1.0,0,1,unknown,Graduate,88374,30
+388,Rayaan Kadakia,60.0,Female,Mumbai,14178.0,8.0,0,0,Unemployed,College,21085,50
+389,Chasmum Master,35.0,Female,Mumbai,31479.0,6.0,0,0,unknown,Graduate,45645,0
+390,Robert Sachdeva,56.0,Female,Mumbai,34043.0,1.0,0,1,Self-Employed,unknown,94177,30
+391,Harrison Kadakia,17.0,Female,Pune,3566.0,5.0,0,0,Employed,Postgraduate,64445,20
+392,Zarna Doctor,21.0,Male,Thane,13955.0,10.0,0,1,Unemployed,Graduate,20476,80
+393,Oeshi Kale,36.0,Female,Mumbai,48830.0,8.0,1,1,Unemployed,unknown,10862,80
+394,Caleb Chaudhari,50.0,Female,Mumbai,16248.0,10.0,1,0,Self-Employed,Postgraduate,84280,30
+395,Chandresh Goda,55.0,Female,Mumbai,4587.0,5.0,1,1,Self-Employed,unknown,80919,70
+396,Ayaan Radhakrishnan,50.0,Female,Nagpur,30223.0,4.0,1,0,Employed,School,73403,20
+397,Lakshmi Konda,45.0,Male,Navi Mumbai,33574.0,4.0,1,1,Employed,unknown,44085,50
+398,Mitesh Rana,48.0,Male,Thane,27910.0,10.0,0,1,unknown,School,49822,40
+399,Michael Varkey,39.0,Male,Navi Mumbai,11987.0,2.0,1,0,Self-Employed,unknown,36414,40
+400,Megha Rai,45.0,Male,Mumbai,33424.0,7.0,1,1,unknown,Postgraduate,95721,60
+401,Patrick Iyengar,51.0,Female,Mumbai,30432.0,5.0,1,0,Unemployed,unknown,8830,40
+402,Ekapad Bora,57.0,Male,Thane,16708.0,8.0,1,1,Unemployed,unknown,69696,80
+403,Samar Balasubramanian,20.0,Male,Thane,10297.0,2.0,1,0,Employed,unknown,35080,40
+404,Frado Gaba,17.0,Female,Navi Mumbai,40037.0,3.0,0,0,Employed,School,12414,0
+405,Oliver Vala,26.0,Female,Mumbai,8340.0,2.0,1,0,Self-Employed,unknown,27435,40
+406,Oscar Shetty,25.0,Male,Mumbai,26089.0,2.0,1,0,Unemployed,unknown,80986,40
+407,Sachi Dugar,48.0,Female,Mumbai,44230.0,10.0,0,0,Self-Employed,unknown,86700,10
+408,Yatan Lala,53.0,Male,Mumbai,26089.0,9.0,0,0,unknown,Graduate,95943,10
+409,Vanya Muni,42.0,Male,Thane,44358.0,4.0,0,0,Unemployed,School,30519,20
+410,Vamakshi Bhavsar,27.0,Female,Mumbai,34896.0,9.0,1,0,Unemployed,unknown,74977,50
+411,Aarav Bahl,30.0,Male,Navi Mumbai,24007.0,3.0,1,0,unknown,College,97192,20
+412,Noah Kaul,31.0,Female,Mumbai,21947.0,5.0,0,1,Employed,unknown,15010,30
+413,Irya Mukherjee,32.0,Female,Mumbai,16385.0,6.0,1,1,unknown,Postgraduate,97842,50
+414,Lekha Nath,42.0,Female,Mumbai,22748.0,9.0,1,1,Unemployed,College,42421,80
+415,Keya Sarkar,39.0,Female,Mumbai,49734.0,5.0,0,1,Self-Employed,College,67536,30
+416,Hredhaan Khurana,25.0,Male,Mumbai,37678.0,9.0,0,0,Employed,Postgraduate,40391,10
+417,Yatan Sur,39.0,Male,Thane,20678.0,10.0,1,0,Employed,Graduate,68055,30
+418,Jack Rattan,25.0,Male,Mumbai,6906.0,8.0,0,0,Self-Employed,College,79749,30
+419,Samaksh Boase,41.0,Male,Thane,11879.0,4.0,0,0,Self-Employed,College,78049,20
+420,Yadavi Bhatia,20.0,Male,Navi Mumbai,26089.0,8.0,1,0,Self-Employed,unknown,18329,30
+421,Balvan Manda,30.0,Male,Mumbai,21361.0,1.0,0,0,Self-Employed,unknown,13337,0
+422,Urvi Buch,18.0,Female,Thane,3865.0,4.0,0,1,unknown,Postgraduate,78912,50
+423,Yatin Swaminathan,42.0,Female,Mumbai,6248.0,1.0,1,0,Self-Employed,School,43210,40
+424,Vanya Bhatnagar,50.0,Male,Mumbai,5393.0,1.0,0,0,Self-Employed,unknown,35762,20
+425,Viraj Bera,39.0,Female,Mumbai,15837.0,8.0,1,1,unknown,Graduate,63690,60
+426,Brinda Shan,39.0,Female,Mumbai,47096.0,8.0,1,0,Unemployed,School,84513,50
+427,Qushi Raj,50.0,Female,Mumbai,14178.0,6.0,1,1,Employed,Postgraduate,7888,70
+428,Ekantika Tripathi,25.0,Male,Mumbai,26089.0,3.0,0,1,unknown,unknown,68644,30
+429,Gopal Hayre,17.0,Male,Mumbai,44050.0,9.0,1,0,unknown,Graduate,53448,30
+430,Rayaan Walia,53.0,Male,Thane,42619.0,8.0,0,1,Employed,unknown,85878,40
+431,Priya Sunder,23.0,Male,Mumbai,35269.0,7.0,1,0,Self-Employed,School,48065,30
+432,Chakradhar Chacko,35.0,Male,Thane,3850.0,4.0,0,1,Employed,Graduate,21358,50
+433,Hemangini Varkey,52.0,Female,Nagpur,7821.0,8.0,0,1,Self-Employed,Postgraduate,47242,60
+434,Yagnesh Kulkarni,50.0,Female,Pune,0.0,2.0,1,0,unknown,College,30373,40
+435,Yashvi Dara,52.0,Female,Nagpur,14340.0,8.0,1,1,Unemployed,unknown,16914,100
+436,Ekiya Sehgal,35.0,Female,Mumbai,11019.0,4.0,1,1,Unemployed,College,48477,90
+437,Vinaya Sinha,18.0,Male,Mumbai,24836.0,2.0,1,0,Employed,School,15466,20
+438,Hemangini Nadig,30.0,Male,Thane,20710.0,3.0,1,1,Employed,Postgraduate,98198,50
+439,Leela Zachariah,38.0,Male,Thane,46686.0,10.0,0,1,Employed,School,30803,40
+440,Fitan Din,39.0,Male,Thane,3414.0,7.0,0,0,Self-Employed,Graduate,94844,30
+441,David Sharma,48.0,Female,Pune,5745.0,7.0,1,1,Employed,Postgraduate,65436,80
+442,Dayamai Lalla,48.0,Female,Pune,16534.0,2.0,1,1,unknown,Graduate,76997,50
+443,Viraj Venkatesh,44.0,Female,Thane,21592.0,10.0,1,1,Employed,unknown,16478,60
+444,Henry Vasa,41.0,Female,Navi Mumbai,32754.0,7.0,1,1,Employed,Postgraduate,46413,60
+445,Balveer Chad,23.0,Female,Mumbai,40777.0,7.0,0,1,Employed,School,15336,40
+446,Omaja Mishra,27.0,Female,Mumbai,24883.0,2.0,0,0,Self-Employed,unknown,94721,0
+447,Varenya Yadav,43.0,Male,Navi Mumbai,26089.0,3.0,0,0,Employed,School,23659,0
+448,Wahab Sood,27.0,Male,Mumbai,10780.0,10.0,0,0,Self-Employed,Graduate,83175,30
+449,Ishwar Dhar,58.0,Male,Navi Mumbai,17006.0,10.0,0,0,Self-Employed,Postgraduate,85301,10
+450,Girish Goswami,39.0,Male,Mumbai,11000.0,7.0,1,1,Employed,School,44078,80
+451,Geetika Contractor,57.0,Male,Mumbai,43339.0,5.0,1,0,Unemployed,College,21636,40
+452,Lipika Chad,52.0,Male,Mumbai,19362.0,9.0,0,0,Employed,Graduate,84375,10
+453,Naksh Wali,55.0,Male,Mumbai,26089.0,7.0,1,0,unknown,unknown,80283,30
+454,Inaya Nagi,60.0,Male,Mumbai,26089.0,5.0,0,1,unknown,unknown,62831,30
+455,Devika Khatri,52.0,Female,Mumbai,40871.0,8.0,0,1,Self-Employed,School,82540,40
+456,Rajeshri Salvi,32.0,Female,Mumbai,8568.0,8.0,0,1,unknown,unknown,5204,60
+457,Ijaya Goda,5.0,Female,Mumbai,13579.0,5.0,1,1,unknown,unknown,51283,70
+458,Parth D’Alia,32.0,Female,Mumbai,28755.0,4.0,1,0,Employed,Postgraduate,90344,20
+459,Suhani Sawhney,40.0,Female,Mumbai,15043.0,7.0,0,1,Unemployed,College,63214,60
+460,Adya Batta,48.0,Male,Mumbai,7080.0,1.0,0,1,unknown,Postgraduate,21459,50
+461,Simon Kalita,30.0,Male,Mumbai,38550.0,6.0,0,0,Unemployed,School,93822,20
+462,Veer Jayaraman,28.0,Female,Nagpur,21794.0,2.0,0,0,Unemployed,College,14314,20
+463,Gayathri Bala,25.0,Female,Thane,45449.0,1.0,0,0,Unemployed,College,63157,20
+464,Qushi Bhardwaj,56.0,Female,Mumbai,33917.0,1.0,1,1,Unemployed,unknown,73149,70
+465,Charan Mand,23.0,Female,Thane,45460.0,3.0,1,1,Employed,College,51323,50
+466,Rajeshri Nadkarni,39.0,Female,Mumbai,11308.0,4.0,1,0,Employed,unknown,54788,40
+467,Oviya Badal,44.0,Female,Thane,29363.0,3.0,1,0,Employed,College,63743,20
+468,Saanvi Kaur,58.0,Female,Mumbai,9929.0,8.0,1,0,unknown,School,12368,50
+469,Widisha Atwal,25.0,Female,Thane,16416.0,7.0,0,1,unknown,unknown,21372,40
+470,Zehaan Shetty,50.0,Male,Nagpur,10065.0,1.0,1,1,Unemployed,Postgraduate,89313,90
+471,Chaitaly Grewal,27.0,Male,Thane,29588.0,6.0,1,0,unknown,School,87078,20
+472,Om Dewan,39.0,Female,Mumbai,25343.0,1.0,0,0,Employed,Graduate,5822,0
+473,Nidhi Nadkarni,17.0,Female,Thane,26089.0,1.0,1,1,Self-Employed,School,26519,50
+474,Utkarsh Samra,55.0,Female,Mumbai,24649.0,8.0,0,0,unknown,Graduate,54808,10
+475,Tripti Deshmukh,39.0,Female,Mumbai,26089.0,2.0,1,0,Employed,School,39979,20
+476,David Swamy,18.0,Female,Mumbai,7800.0,3.0,0,0,Employed,unknown,70670,20
+477,Megha Bhatia,59.0,Male,Thane,12125.0,6.0,0,1,unknown,unknown,66308,50
+478,Pushti Rao,52.0,Female,Thane,4760.0,9.0,1,1,Employed,unknown,60559,80
+479,Mugdha Dasgupta,39.0,Male,Pune,26089.0,7.0,0,1,Unemployed,Graduate,66088,60
+480,Ikshita Dugar,57.0,Female,Pune,4102.0,4.0,1,1,Unemployed,College,68913,90
+481,Fariq Bhatti,33.0,Female,Mumbai,48593.0,7.0,0,1,unknown,Graduate,25941,40
+482,Lucky Mallick,39.0,Female,Mumbai,26089.0,1.0,0,0,Self-Employed,College,62370,0
+483,Indrajit Raval,21.0,Female,Mumbai,45948.0,9.0,0,0,Unemployed,Postgraduate,39427,30
+484,Reva Dugar,44.0,Male,Mumbai,13922.0,10.0,1,0,Employed,College,33412,50
+485,Dhruv Kothari,33.0,Female,Thane,46053.0,6.0,0,1,Self-Employed,Graduate,5659,30
+486,Sneha Majumdar,41.0,Female,Mumbai,20447.0,10.0,1,1,Employed,College,28406,60
+487,Noah Bains,39.0,Female,Mumbai,32259.0,5.0,1,1,unknown,unknown,71287,50
+488,Balendra Naik,28.0,Female,Mumbai,42362.0,4.0,0,0,Self-Employed,College,89963,0
+489,Hardik Oommen,32.0,Female,Mumbai,30187.0,9.0,1,0,Self-Employed,College,41417,30
+490,Hema Mand,38.0,Female,Mumbai,34878.0,9.0,1,0,Self-Employed,Postgraduate,62182,30
+491,Adweta Barad,39.0,Male,Mumbai,9249.0,8.0,1,0,unknown,College,58587,50
+492,Vanya Mandal,53.0,Female,Pune,4033.0,9.0,0,0,unknown,unknown,84027,30
+493,Naveen Bakshi,59.0,Female,Mumbai,34087.0,1.0,1,0,unknown,College,42330,20
+494,Oeshi Gole,52.0,Male,Mumbai,14537.0,3.0,1,1,unknown,unknown,66726,70
+495,Aarna Sengupta,19.0,Male,Navi Mumbai,25099.0,2.0,0,0,Unemployed,unknown,14115,20
+496,Kamala Kota,57.0,Female,Nagpur,44485.0,1.0,0,0,unknown,Postgraduate,77549,0
+497,Fiyaz Chahal,39.0,Female,Nagpur,26089.0,1.0,1,1,Self-Employed,Graduate,78390,50
+498,Isha Bedi,39.0,Male,Thane,38625.0,6.0,1,1,Employed,Graduate,28483,50
+499,Anita Mand,5.0,Male,Mumbai,40170.0,9.0,0,1,unknown,Graduate,22608,40
+500,Azaan Chaudhry,20.0,Male,Mumbai,16382.0,6.0,0,1,unknown,College,9693,30
+501,Parth Dewan,55.0,Male,Pune,9646.0,2.0,0,1,Unemployed,unknown,75396,70
+502,Anvi Lad,44.0,Female,Mumbai,39808.0,6.0,0,1,unknown,College,96405,30
+503,Siya Comar,39.0,Female,Thane,0.0,10.0,1,1,Unemployed,unknown,81863,100
+504,Arunima Batta,28.0,Female,Navi Mumbai,6724.0,8.0,1,0,Unemployed,unknown,79005,70
+505,Kiaan Iyengar,38.0,Male,Mumbai,6942.0,3.0,0,1,unknown,unknown,19335,50
+506,Logan Gulati,33.0,Male,Mumbai,46155.0,9.0,0,0,Employed,College,91176,10
+507,Gaurika Nagarajan,36.0,Female,Navi Mumbai,10662.0,8.0,1,0,unknown,Postgraduate,84493,50
+508,Urishilla Sethi,38.0,Female,Nagpur,26089.0,9.0,0,0,unknown,School,85429,10
+509,Vihaan Kata,36.0,Male,Thane,35086.0,6.0,0,0,unknown,Postgraduate,98481,0
+510,Lopa Shanker,58.0,Male,Mumbai,28555.0,8.0,1,1,Employed,Graduate,27354,60
+511,Abeer Bera,46.0,Female,Thane,3274.0,7.0,1,1,Employed,Graduate,80754,80
+512,Charvi Desai,38.0,Female,Mumbai,45249.0,1.0,1,0,Unemployed,unknown,92417,40
+513,Isaac Nadkarni,22.0,Male,Thane,43410.0,1.0,0,0,Self-Employed,College,5903,0
+514,Isaiah Ravel,55.0,Male,Nagpur,26089.0,1.0,0,0,unknown,School,42664,0
+515,Oviya Kar,5.0,Male,Mumbai,26706.0,3.0,1,1,Employed,unknown,66070,50
+516,Chanakya Chandra,56.0,Male,Mumbai,22735.0,0.0,0,1,Self-Employed,Graduate,56586,30
+517,Anay Halder,51.0,Female,Mumbai,8072.0,2.0,1,0,unknown,College,49372,40
+518,Aisha##,20.0,Female,Mumbai,34854.0,6.0,1,0,Employed,Postgraduate,34205,20
+519,Niharika Sankar,42.0,Male,Navi Mumbai,7176.0,7.0,1,0,unknown,College,68358,50
+520,Krishna Aurora,41.0,Female,Mumbai,37387.0,4.0,0,1,Unemployed,School,28008,50
+521,Aisha##,58.0,Male,Mumbai,26089.0,6.0,0,1,Self-Employed,College,43682,30
+522,Nimrat Kala,27.0,Female,Mumbai,4932.0,8.0,1,0,Employed,Postgraduate,73119,50
+523,Bhavini Sachdeva,60.0,Female,Mumbai,49574.0,5.0,0,0,Unemployed,Postgraduate,85315,20
+524,Panini Sachdeva,18.0,Female,Pune,26089.0,5.0,0,0,Self-Employed,Postgraduate,13845,0
+525,Jackson Rao,20.0,Female,Navi Mumbai,26089.0,6.0,1,0,Employed,unknown,76667,20
+526,Chakradev Koshy,58.0,Female,Thane,5184.0,2.0,0,1,Self-Employed,unknown,35699,50
+527,Daksha Sagar,38.0,Female,Mumbai,45146.0,7.0,0,0,Unemployed,unknown,73619,30
+528,Gauri Natarajan,25.0,Female,Thane,31652.0,1.0,0,0,Employed,Graduate,81631,0
+529,Kai Borah,54.0,Male,Pune,17649.0,6.0,1,0,Self-Employed,unknown,20528,20
+530,Upma Halder,39.0,Male,Mumbai,28851.0,8.0,0,1,Unemployed,College,61343,60
+531,Hredhaan Ganguly,39.0,Male,Navi Mumbai,23729.0,10.0,0,1,unknown,School,17407,40
+532,Indrajit Sem,45.0,Male,Mumbai,5531.0,6.0,1,0,Self-Employed,unknown,27679,40
+533,Zayyan Balasubramanian,39.0,Female,Mumbai,5795.0,1.0,1,0,Unemployed,Graduate,52002,60
+534,Hemang Amble,33.0,Female,Mumbai,13961.0,9.0,0,0,unknown,School,29072,30
+535,Chanchal Wadhwa,48.0,Female,Thane,5816.0,4.0,1,1,Employed,College,89314,70
+536,Kritika Mall,53.0,Male,Navi Mumbai,24073.0,10.0,1,0,Unemployed,Postgraduate,85478,50
+537,Priya%%%,25.0,Male,Mumbai,49308.0,4.0,0,1,Self-Employed,Graduate,69140,30
+538,Luke Shere,46.0,Male,Pune,43675.0,5.0,0,1,Unemployed,Postgraduate,81810,50
+539,Tristan Raval,58.0,Female,Nagpur,47978.0,4.0,0,1,unknown,Graduate,50366,30
+540,Samarth Babu,31.0,Female,Nagpur,25086.0,10.0,0,1,Unemployed,School,36873,60
+541,Devansh Aggarwal,58.0,Male,Mumbai,6398.0,6.0,1,1,Self-Employed,unknown,61191,70
+542,Onkar Dutta,39.0,Female,Mumbai,12136.0,9.0,0,1,Employed,School,6511,60
+543,Rohan Suri,29.0,Male,Nagpur,11840.0,9.0,0,1,Self-Employed,College,97054,60
+544,Yashoda Chanda,26.0,Male,Nagpur,48036.0,5.0,1,0,Employed,School,70085,20
+545,Vaishnavi Mander,45.0,Female,Nagpur,6953.0,10.0,0,1,Unemployed,Postgraduate,30850,80
+546,Udyati Khosla,40.0,Male,Thane,10544.0,10.0,0,0,Unemployed,unknown,68346,50
+547,Alka Atwal,55.0,Female,Navi Mumbai,7240.0,6.0,1,1,Self-Employed,School,19442,70
+548,Chameli Bumb,60.0,Female,Mumbai,41942.0,10.0,1,0,Employed,Postgraduate,95142,30
+549,Ekta Bir,36.0,Male,Mumbai,12685.0,5.0,1,0,Unemployed,unknown,82320,60
+550,Chanakya Agate,41.0,Male,Mumbai,49751.0,3.0,1,0,Self-Employed,School,77186,20
+551,Girindra Rau,23.0,Male,Mumbai,28770.0,7.0,1,1,Unemployed,Graduate,67908,80
+552,Gaurang Bora,48.0,Female,Mumbai,10932.0,7.0,1,0,Employed,unknown,73558,50
+553,Azaan Bora,36.0,Male,Thane,31854.0,4.0,0,0,Self-Employed,College,52554,0
+554,Gaurangi Rai,49.0,Female,Nagpur,25374.0,1.0,1,0,Self-Employed,Postgraduate,66287,20
+555,Keya Gole,60.0,Male,Nagpur,31095.0,1.0,1,1,Self-Employed,Postgraduate,92203,50
+556,Gagan Puri,17.0,Male,Thane,28295.0,3.0,0,0,Employed,School,16518,0
+557,Rehaan Balasubramanian,18.0,Female,Mumbai,21045.0,2.0,1,1,unknown,unknown,57390,50
+558,Banjeet Kata,35.0,Male,Mumbai,22665.0,4.0,1,1,Self-Employed,Graduate,59773,50
+559,Vyanjana Shere,39.0,Male,Pune,30616.0,5.0,1,1,unknown,School,41190,50
+560,Nathan Mann,45.0,Female,Navi Mumbai,34740.0,4.0,0,1,Unemployed,Postgraduate,51075,50
+561,Indali Srinivas,47.0,Male,Mumbai,47356.0,1.0,1,0,unknown,unknown,96874,20
+562,Madhav Yadav,17.0,Female,Mumbai,24234.0,4.0,0,1,unknown,Graduate,43639,30
+563,Charvi Gola,39.0,Female,Mumbai,37006.0,3.0,0,0,unknown,unknown,6988,0
+564,Onveer Chatterjee,33.0,Female,Mumbai,48813.0,7.0,1,1,unknown,Postgraduate,25435,60
+565,Watika Dhawan,59.0,Female,Thane,22620.0,1.0,1,1,Unemployed,Postgraduate,27501,70
+566,Ati Iyer,31.0,Male,Mumbai,20560.0,8.0,1,1,Employed,School,15861,60
+567,Vedant Singh,31.0,Male,Nagpur,47729.0,9.0,1,0,Employed,unknown,39639,30
+568,Jeevika Shankar,60.0,Female,Navi Mumbai,43805.0,4.0,1,0,Employed,School,89538,20
+569,Harish Deshpande,56.0,Female,Nagpur,26089.0,8.0,1,1,Unemployed,Postgraduate,74444,80
+570,Parth Bahl,39.0,Female,Mumbai,15869.0,7.0,1,1,unknown,unknown,22579,60
+571,Yoshita Lad,22.0,Female,Mumbai,36967.0,6.0,0,1,unknown,Graduate,12584,30
+572,Om Bhat,55.0,Female,Mumbai,46139.0,9.0,0,0,Self-Employed,unknown,78622,10
+573,Lila Munshi,49.0,Female,Mumbai,38923.0,5.0,0,0,Unemployed,unknown,24878,20
+574,Jalsa Chanda,59.0,Female,Mumbai,48329.0,3.0,1,1,Unemployed,College,34739,70
+575,Umang Sood,25.0,Male,Mumbai,5601.0,7.0,0,1,Employed,Graduate,82141,60
+576,Hemal Khosla,42.0,Male,Mumbai,18872.0,6.0,0,0,Employed,College,6537,0
+577,Harini Korpal,39.0,Male,Mumbai,46232.0,2.0,0,0,Employed,College,64049,0
+578,Aisha##,58.0,Female,Mumbai,27471.0,8.0,1,0,Employed,Graduate,22269,30
+579,David Raghavan,39.0,Male,Pune,41157.0,1.0,0,0,unknown,School,13544,0
+580,Veer Bera,27.0,Male,Mumbai,14700.0,4.0,0,1,unknown,unknown,42587,50
+581,Ijaya Nanda,24.0,Male,Mumbai,38050.0,2.0,1,0,Employed,unknown,77538,20
+582,Ikshita Kala,31.0,Female,Mumbai,40426.0,9.0,0,0,Self-Employed,Graduate,12129,10
+583,Wridesh Madan,29.0,Female,Mumbai,11239.0,10.0,0,1,Self-Employed,Graduate,53603,60
+584,Upkaar More,51.0,Female,Mumbai,3330.0,1.0,0,1,unknown,unknown,43281,50
+585,Tristan Dutt,39.0,Female,Mumbai,47684.0,7.0,0,0,Employed,College,13378,10
+586,Pratyush Natarajan,60.0,Male,Nagpur,9771.0,4.0,0,0,unknown,School,74452,20
+587,Advika Varty,5.0,Female,Mumbai,20321.0,9.0,0,0,Unemployed,Postgraduate,89225,30
+588,Joshua Hora,26.0,Male,Thane,6578.0,9.0,1,1,unknown,Postgraduate,39886,80
+589,Anamika Ravel,31.0,Female,Nagpur,31299.0,4.0,1,1,Unemployed,unknown,85953,70
+590,Qabil Sem,34.0,Male,Mumbai,0.0,3.0,1,1,unknown,College,31003,70
+591,Chanakya Mistry,48.0,Male,Pune,19196.0,2.0,1,0,Self-Employed,School,7595,20
+592,Jason Toor,28.0,Male,Nagpur,23234.0,2.0,1,1,Unemployed,College,50104,70
+593,Neha Dar,55.0,Male,Pune,26089.0,8.0,1,0,Employed,College,95206,30
+594,Leela Raman,40.0,Female,Mumbai,43011.0,4.0,0,0,Self-Employed,College,66235,0
+595,Sathvik Chokshi,26.0,Male,Mumbai,24202.0,3.0,0,0,Self-Employed,College,50333,0
+596,Samarth Balan,33.0,Female,Nagpur,20738.0,7.0,1,1,Self-Employed,Postgraduate,54513,60
+597,Atharv Sunder,29.0,Female,Mumbai,23308.0,2.0,1,0,unknown,unknown,99690,20
+598,Shaurya Dhaliwal,40.0,Male,Mumbai,30394.0,8.0,0,0,Self-Employed,unknown,81148,10
+599,Ekta Saran,51.0,Male,Navi Mumbai,26089.0,7.0,1,0,unknown,Postgraduate,85442,30
+600,Eshana Sunder,18.0,Male,Mumbai,6312.0,8.0,0,0,Unemployed,Postgraduate,80619,50
+601,Nandini Muni,17.0,Female,Thane,26089.0,5.0,0,1,Unemployed,Graduate,29364,50
+602,Saksham Gokhale,25.0,Female,Thane,38787.0,7.0,0,0,Self-Employed,College,73833,10
+603,Ishaan Ravi,28.0,Female,Pune,29081.0,10.0,1,1,Self-Employed,unknown,34129,60
+604,Tanish Ratta,28.0,Female,Mumbai,16923.0,3.0,1,0,Unemployed,College,13166,40
+605,Jagat Raghavan,55.0,Male,Pune,43798.0,9.0,1,1,unknown,School,17171,60
+606,Charles Ramanathan,39.0,Male,Mumbai,37641.0,5.0,0,0,unknown,unknown,60522,0
+607,Megha Trivedi,47.0,Female,Mumbai,14702.0,1.0,1,1,unknown,unknown,81577,70
+608,Gagan Ahluwalia,34.0,Female,Mumbai,44459.0,1.0,0,1,Self-Employed,Graduate,76712,30
+609,Qadim Ben,43.0,Male,Mumbai,25898.0,10.0,0,0,unknown,unknown,8639,10
+610,Gautam Lad,28.0,Female,Mumbai,26089.0,10.0,1,0,Unemployed,Graduate,91956,50
+611,Jason Dhingra,23.0,Female,Navi Mumbai,8241.0,2.0,1,1,Self-Employed,School,56690,70
+612,Zashil Pal,31.0,Male,Mumbai,48782.0,4.0,0,1,Unemployed,College,41481,50
+613,Samarth More,37.0,Female,Mumbai,39196.0,10.0,1,1,Self-Employed,School,66850,60
+614,Kamala Batra,39.0,Female,Thane,19810.0,6.0,1,0,Employed,Postgraduate,48265,20
+615,Indali Sandhu,30.0,Female,Mumbai,46164.0,8.0,0,0,Self-Employed,unknown,17269,10
+616,Samesh Pandit,22.0,Male,Nagpur,19326.0,5.0,1,1,unknown,School,82240,50
+617,Mitali Oza,44.0,Female,Mumbai,47863.0,3.0,1,1,Self-Employed,unknown,23551,50
+618,Lopa Mander,47.0,Male,Nagpur,20177.0,1.0,0,0,Employed,College,28548,0
+619,Alka Pradhan,23.0,Male,Navi Mumbai,26089.0,8.0,1,1,unknown,Postgraduate,65881,60
+620,Frado Chada,39.0,Male,Mumbai,40465.0,5.0,1,1,Employed,unknown,61399,50
+621,Vritti Agate,24.0,Male,Mumbai,3946.0,4.0,1,1,Unemployed,Graduate,84591,90
+622,Chatresh Vig,49.0,Female,Pune,26089.0,9.0,1,0,Self-Employed,Postgraduate,45579,30
+623,Pranit Nagi,51.0,Female,Mumbai,15933.0,4.0,1,0,Self-Employed,Graduate,25026,20
+624,Ekantika More,28.0,Female,Pune,47661.0,1.0,1,1,unknown,unknown,89478,50
+625,Kevin Minhas,42.0,Female,Thane,22438.0,8.0,0,0,Employed,Graduate,26817,10
+626,Yochana Halder,36.0,Male,Thane,21555.0,9.0,1,1,Unemployed,College,79087,80
+627,Raghav Issac,17.0,Male,Mumbai,16582.0,3.0,0,0,Unemployed,Postgraduate,91572,20
+628,Abha Srinivas,44.0,Female,Pune,23508.0,8.0,0,1,Self-Employed,Postgraduate,20054,40
+629,Rachit Tandon,55.0,Female,Mumbai,25912.0,7.0,0,1,Employed,Postgraduate,90482,40
+630,Nidra Radhakrishnan,28.0,Female,Mumbai,8148.0,8.0,0,1,Employed,College,26532,60
+631,Alexander Master,60.0,Female,Thane,34262.0,7.0,1,1,unknown,College,80396,60
+632,Falan Dara,28.0,Female,Mumbai,39203.0,8.0,1,0,Employed,School,79573,30
+633,Nihal Trivedi,39.0,Male,Mumbai,35313.0,10.0,0,1,Self-Employed,Graduate,35904,40
+634,Harsh Mittal,30.0,Male,Mumbai,20987.0,1.0,0,1,Self-Employed,College,32691,30
+635,Chanakya Saini,20.0,Male,Pune,20685.0,9.0,0,0,Unemployed,Graduate,61944,30
+636,Lucky Palla,41.0,Female,Thane,4364.0,6.0,0,0,unknown,College,97454,20
+637,Priya%%%,36.0,Male,Nagpur,35427.0,6.0,1,1,Self-Employed,Postgraduate,10852,50
+638,Radha Balan,39.0,Female,Mumbai,38633.0,6.0,1,0,Unemployed,School,30134,40
+639,Samuel Pingle,56.0,Female,Mumbai,8031.0,4.0,1,1,Unemployed,Postgraduate,77858,90
+640,Faraj Bir,54.0,Female,Nagpur,47608.0,10.0,1,0,Employed,College,61546,30
+641,Tanvi Swamy,57.0,Male,Mumbai,21468.0,6.0,1,0,Unemployed,Graduate,13790,40
+642,Atharv Palla,49.0,Female,Mumbai,26089.0,3.0,0,0,Unemployed,School,11259,20
+643,Timothy Madan,5.0,Male,Thane,44979.0,3.0,0,1,unknown,unknown,93614,30
+644,Pratyush Aurora,54.0,Male,Thane,30989.0,2.0,0,1,Employed,School,60147,30
+645,Prisha Grover,43.0,Female,Mumbai,24469.0,3.0,1,1,Unemployed,College,45717,70
+646,Kashvi Bal,47.0,Female,Navi Mumbai,15552.0,3.0,0,0,Self-Employed,Postgraduate,69169,0
+647,Vedika Pandey,55.0,Male,Thane,7707.0,7.0,0,0,Self-Employed,Graduate,16061,30
+648,Anay Soni,45.0,Male,Mumbai,26089.0,9.0,0,1,Self-Employed,Graduate,80200,40
+649,Logan Choudhury,38.0,Female,Mumbai,24114.0,4.0,1,0,Unemployed,Postgraduate,52578,40
+650,Yashoda Misra,17.0,Male,Mumbai,25231.0,1.0,0,0,Self-Employed,School,34388,0
+651,Devansh Bhat,42.0,Male,Mumbai,18324.0,4.0,0,1,unknown,unknown,80969,30
+652,Ryan Raj,40.0,Male,Thane,28749.0,6.0,1,1,unknown,Postgraduate,48334,50
+653,Damyanti Das,5.0,Male,Mumbai,9328.0,2.0,0,0,Self-Employed,Graduate,29480,20
+654,Yashoda Aggarwal,34.0,Male,Mumbai,26089.0,7.0,0,1,Unemployed,Graduate,21802,60
+655,Quincy Hora,22.0,Male,Navi Mumbai,33648.0,1.0,1,0,Unemployed,College,98384,40
+656,Simon Shan,33.0,Female,Thane,18185.0,5.0,0,1,Self-Employed,unknown,19152,30
+657,Aarush Kapoor,47.0,Male,Pune,5757.0,1.0,0,1,Self-Employed,College,47234,50
+658,Abeer Saran,22.0,Male,Navi Mumbai,38748.0,5.0,1,0,Self-Employed,unknown,7420,20
+659,Gauri Borde,21.0,Male,Mumbai,14919.0,0.0,1,0,unknown,unknown,85881,40
+660,Ati Kalita,33.0,Female,Thane,14608.0,3.0,1,0,Unemployed,unknown,42028,60
+661,Jagdish Palla,34.0,Male,Nagpur,40629.0,4.0,1,1,Unemployed,Graduate,85244,70
+662,Abdul Behl,38.0,Female,Nagpur,12105.0,3.0,1,0,Employed,College,44279,40
+663,Thomas Mani,54.0,Female,Mumbai,21255.0,1.0,1,1,Unemployed,unknown,46022,70
+664,Ladli Pandey,51.0,Female,Mumbai,31798.0,3.0,1,1,unknown,College,80923,50
+665,Kavya Dani,22.0,Female,Nagpur,14740.0,2.0,1,0,unknown,College,82037,40
+666,Jasmit Thakkar,47.0,Male,Mumbai,43501.0,6.0,0,0,unknown,Postgraduate,25313,0
+667,Raagini Varghese,26.0,Female,Pune,37846.0,9.0,1,0,Employed,College,83508,30
+668,Azaan Mital,44.0,Female,Pune,9054.0,3.0,1,0,Employed,School,13753,40
+669,Anmol Tak,41.0,Female,Mumbai,19250.0,2.0,0,0,Self-Employed,Postgraduate,77016,0
+670,Yoshita Sidhu,19.0,Female,Nagpur,23293.0,3.0,1,0,Employed,College,37013,20
+671,Aradhana Ganguly,20.0,Male,Mumbai,15128.0,9.0,0,1,Employed,School,72968,40
+672,Mohini Memon,39.0,Female,Pune,39403.0,8.0,1,0,Unemployed,Graduate,11378,50
+673,Pushti Date,21.0,Female,Thane,26089.0,1.0,0,1,Employed,School,44877,30
+674,Praneel Vala,53.0,Male,Thane,7894.0,9.0,0,0,Employed,unknown,5081,30
+675,Mason Rattan,17.0,Female,Nagpur,26089.0,1.0,0,0,Self-Employed,unknown,94439,0
+676,Keya Rajagopalan,58.0,Male,Mumbai,13411.0,5.0,0,1,Unemployed,Graduate,63295,70
+677,Warda Tank,34.0,Female,Thane,44392.0,5.0,0,1,Unemployed,unknown,57929,50
+678,Neha Padmanabhan,58.0,Female,Navi Mumbai,3350.0,5.0,1,1,Employed,School,15597,70
+679,Chatura Basak,52.0,Female,Navi Mumbai,24937.0,7.0,1,0,unknown,School,68333,30
+680,Tripti Prabhu,39.0,Female,Mumbai,16122.0,10.0,0,1,Employed,unknown,97186,40
+681,Ekaja Chopra,55.0,Male,Pune,23605.0,6.0,0,1,Employed,Graduate,39651,30
+682,Gaurangi More,39.0,Male,Mumbai,11392.0,7.0,1,1,unknown,School,41541,80
+683,Manthan Sodhi,23.0,Male,Pune,25286.0,0.0,1,0,Unemployed,College,53904,40
+684,Lakshit Chauhan,46.0,Female,Mumbai,25147.0,6.0,0,0,unknown,School,16804,0
+685,Hemal Chacko,55.0,Female,Thane,22071.0,3.0,0,1,Employed,College,88003,30
+686,Jeet Mistry,43.0,Female,Mumbai,10165.0,10.0,0,0,unknown,School,33588,30
+687,Damyanti Om,22.0,Female,Thane,47452.0,6.0,1,0,unknown,School,20384,20
+688,Yash Jani,60.0,Female,Thane,11686.0,6.0,0,0,Employed,unknown,38858,20
+689,Omya Rana,25.0,Female,Mumbai,38516.0,3.0,1,1,unknown,College,93787,50
+690,Shravya Mody,20.0,Female,Mumbai,5001.0,1.0,1,0,Unemployed,Graduate,45535,60
+691,Chaitanya Prakash,57.0,Male,Mumbai,12811.0,3.0,1,1,Employed,College,99136,70
+692,Aayush Brahmbhatt,39.0,Female,Mumbai,49238.0,4.0,0,1,Unemployed,School,43727,50
+693,Anmol Dalal,55.0,Female,Thane,46580.0,1.0,1,0,Unemployed,unknown,98351,40
+694,Abdul Pandey,43.0,Female,Mumbai,9694.0,5.0,1,0,unknown,unknown,76601,40
+695,Yashvi Bains,60.0,Female,Pune,16696.0,1.0,1,0,Employed,College,89794,20
+696,Alexander Puri,27.0,Female,Nagpur,17769.0,7.0,1,0,Employed,Graduate,59986,30
+697,Jagdish Gokhale,35.0,Male,Mumbai,12172.0,6.0,1,0,unknown,School,79954,40
+698,Hemang Sunder,30.0,Male,Nagpur,43548.0,8.0,1,0,Unemployed,Graduate,5944,50
+699,Rahul@123,46.0,Male,Pune,30665.0,9.0,1,0,Self-Employed,unknown,85477,30
+700,Avni Mangat,44.0,Female,Thane,15400.0,9.0,0,0,Employed,College,50524,10
+701,Joshua Bahl,58.0,Female,Mumbai,29187.0,9.0,0,0,unknown,Graduate,36103,10
+702,Chakradhar Kari,45.0,Male,Mumbai,13812.0,1.0,1,0,Self-Employed,School,19502,40
+703,Mekhala Mann,28.0,Male,Mumbai,26089.0,6.0,1,1,Unemployed,unknown,78145,70
+704,Zayyan Parmer,54.0,Female,Nagpur,12819.0,8.0,1,0,Self-Employed,Graduate,13277,50
+705,Zaitra Sidhu,58.0,Female,Navi Mumbai,40289.0,7.0,0,0,Employed,Graduate,40343,10
+706,Bina Yogi,49.0,Male,Navi Mumbai,20437.0,4.0,1,0,Employed,School,5269,20
+707,Meghana Sen,39.0,Female,Thane,20540.0,6.0,1,0,Unemployed,School,79752,40
+708,Edhitha Srinivas,42.0,Male,Thane,30394.0,1.0,0,0,Employed,College,24871,0
+709,Ikshita Kala,26.0,Female,Pune,41028.0,1.0,1,0,Self-Employed,Postgraduate,55308,20
+710,Warinder Bedi,37.0,Female,Pune,31709.0,4.0,0,0,unknown,unknown,94390,0
+711,Jairaj Mangal,50.0,Female,Thane,29638.0,8.0,0,0,Self-Employed,College,63537,10
+712,Aditya Tata,25.0,Female,Mumbai,43457.0,5.0,0,1,unknown,College,22916,30
+713,Avni Dube,45.0,Male,Thane,32748.0,8.0,1,1,unknown,unknown,68414,60
+714,Jason Jaggi,37.0,Female,Mumbai,36496.0,10.0,0,1,Employed,Graduate,69441,40
+715,Zaid Rege,39.0,Female,Mumbai,10406.0,2.0,0,1,Employed,School,40398,50
+716,Indrajit Anand,46.0,Male,Mumbai,26089.0,4.0,0,1,Self-Employed,Graduate,71587,30
+717,George Din,55.0,Female,Thane,11723.0,5.0,0,1,Unemployed,Graduate,85896,70
+718,Onkar Misra,39.0,Male,Mumbai,33768.0,3.0,0,0,Self-Employed,School,36407,0
+719,Shravya Contractor,47.0,Female,Pune,15731.0,8.0,0,1,Self-Employed,Postgraduate,63799,40
+720,Wahab Varughese,46.0,Male,Nagpur,12418.0,2.0,1,1,unknown,Postgraduate,30469,70
+721,Vrinda Gera,52.0,Female,Mumbai,5727.0,5.0,1,0,Self-Employed,unknown,14505,40
+722,Chandani Kunda,38.0,Male,Mumbai,42318.0,3.0,0,0,Self-Employed,Postgraduate,51744,0
+723,Agastya Bedi,18.0,Male,Thane,49226.0,2.0,0,1,Unemployed,School,98176,50
+724,Watika D’Alia,28.0,Male,Mumbai,10469.0,9.0,0,0,Employed,School,24887,30
+725,Manan Kata,22.0,Female,Mumbai,23822.0,2.0,0,1,Self-Employed,unknown,75228,30
+726,Rajeshri Sur,27.0,Female,Mumbai,26089.0,10.0,0,0,Self-Employed,unknown,7229,10
+727,Robert Uppal,21.0,Male,Mumbai,37521.0,0.0,1,1,Unemployed,School,41965,70
+728,Kavya Johal,44.0,Female,Mumbai,34591.0,3.0,0,0,Unemployed,Postgraduate,47429,20
+729,Barkha Jani,18.0,Female,Thane,21463.0,1.0,0,0,Unemployed,unknown,14336,20
+730,Manthan Bal,44.0,Female,Nagpur,23210.0,10.0,0,1,Self-Employed,unknown,35393,40
+731,Sai Naidu,29.0,Female,Navi Mumbai,11046.0,10.0,0,0,unknown,unknown,83515,30
+732,Amol Ganesan,23.0,Male,Mumbai,26089.0,6.0,1,0,Unemployed,School,91098,40
+733,Faqid Ramachandran,30.0,Male,Mumbai,7968.0,6.0,1,1,Employed,unknown,65429,70
+734,Nimrat Saxena,39.0,Male,Mumbai,41255.0,2.0,0,0,Self-Employed,unknown,38688,0
+735,Gaurangi Bail,18.0,Female,Navi Mumbai,37777.0,3.0,0,0,unknown,College,36154,0
+736,Turvi Pal,20.0,Female,Mumbai,43851.0,10.0,0,1,unknown,Graduate,20221,40
+737,Mohammed Tripathi,33.0,Male,Thane,40136.0,3.0,0,0,Employed,College,46404,0
+738,Oni Narasimhan,56.0,Male,Thane,35434.0,5.0,1,1,Unemployed,College,19342,70
+739,Yahvi Mukhopadhyay,38.0,Male,Nagpur,34023.0,2.0,1,1,Self-Employed,Postgraduate,67884,50
+740,Hema Roy,39.0,Female,Nagpur,16536.0,8.0,0,0,unknown,Graduate,13357,10
+741,Pahal Borra,57.0,Male,Mumbai,18176.0,7.0,1,1,Unemployed,School,65821,80
+742,Manya Acharya,21.0,Female,Pune,11523.0,9.0,0,1,Self-Employed,unknown,50449,60
+743,Gopal Loyal,39.0,Male,Thane,34784.0,9.0,1,1,unknown,unknown,12586,60
+744,Nitesh Saran,40.0,Female,Mumbai,40472.0,1.0,1,1,unknown,Graduate,88672,50
+745,Nachiket Dewan,17.0,Female,Mumbai,41147.0,4.0,1,1,Employed,unknown,67607,50
+746,Kalpit Brar,48.0,Male,Mumbai,24420.0,8.0,0,1,unknown,unknown,65651,40
+747,Anya Pillay,49.0,Female,Thane,25972.0,2.0,0,0,Unemployed,Graduate,29871,20
+748,Daksh Batra,52.0,Male,Mumbai,17976.0,4.0,0,0,Unemployed,Postgraduate,82011,20
+749,Hema Sabharwal,29.0,Female,Thane,26690.0,5.0,1,0,unknown,unknown,51297,20
+750,Amara Rana,39.0,Female,Mumbai,26089.0,4.0,1,0,Unemployed,School,68152,40
+751,Jalsa Chaudhary,31.0,Male,Mumbai,29612.0,1.0,1,0,Self-Employed,unknown,95060,20
+752,Nidhi Ganesan,33.0,Male,Nagpur,16430.0,6.0,0,1,Unemployed,unknown,93312,50
+753,Nimrat Magar,5.0,Male,Mumbai,10131.0,2.0,0,1,Unemployed,School,22871,70
+754,Maanas Ram,57.0,Male,Mumbai,32570.0,6.0,0,0,unknown,unknown,14169,0
+755,Udarsh Wali,42.0,Male,Mumbai,24738.0,6.0,1,0,unknown,unknown,79717,20
+756,Damini Handa,5.0,Female,Mumbai,46543.0,6.0,1,1,Unemployed,School,28669,70
+757,Chatura Lad,27.0,Female,Mumbai,16650.0,7.0,0,1,Self-Employed,unknown,14103,40
+758,Arya Sule,39.0,Female,Mumbai,35810.0,10.0,0,0,Self-Employed,College,8519,10
+759,Nihal Chad,31.0,Female,Mumbai,19416.0,1.0,1,1,unknown,Postgraduate,98200,50
+760,David Thaman,47.0,Female,Mumbai,35863.0,3.0,1,1,Self-Employed,Graduate,72439,50
+761,Shaurya Mitra,39.0,Male,Pune,20967.0,3.0,1,1,Employed,School,73480,50
+762,Gaurangi Anne,40.0,Female,Mumbai,33073.0,1.0,1,1,Employed,Graduate,17033,50
+763,Sanya Mand,39.0,Female,Thane,26089.0,4.0,1,0,Unemployed,unknown,16071,40
+764,Priya%%%,53.0,Female,Navi Mumbai,36503.0,3.0,0,1,Employed,Postgraduate,59303,30
+765,Aashi Kannan,39.0,Female,Mumbai,9964.0,5.0,1,0,Unemployed,School,25643,60
+766,Ubika Sibal,25.0,Male,Mumbai,26185.0,3.0,0,1,unknown,School,63332,30
+767,Lakshmi Chand,35.0,Female,Thane,26089.0,2.0,1,1,Employed,Graduate,63545,50
+768,Hemangini Batra,35.0,Male,Thane,25366.0,6.0,1,1,Unemployed,Graduate,58737,70
+769,Oliver Saha,33.0,Female,Mumbai,3502.0,2.0,0,1,unknown,unknown,8845,50
+770,Vritti Kannan,59.0,Female,Mumbai,22043.0,4.0,0,1,Unemployed,unknown,21760,50
+771,Jatin Basu,53.0,Male,Mumbai,34769.0,7.0,0,0,unknown,Graduate,92041,10
+772,Reva Mishra,39.0,Male,Pune,31999.0,2.0,0,1,Unemployed,Postgraduate,57693,50
+773,Jagvi Patel,39.0,Female,Mumbai,5073.0,3.0,0,0,Employed,School,65556,20
+774,Ria Baria,33.0,Female,Mumbai,20593.0,1.0,0,1,Unemployed,unknown,98543,50
+775,Ekta Bawa,57.0,Male,Mumbai,46546.0,1.0,1,0,unknown,unknown,70089,20
+776,Faris Bassi,29.0,Female,Navi Mumbai,26089.0,6.0,1,0,Employed,Postgraduate,57581,20
+777,Leela Ravel,41.0,Female,Navi Mumbai,23149.0,3.0,0,0,Self-Employed,College,5483,0
+778,Dalbir Sahota,17.0,Female,Navi Mumbai,47970.0,2.0,1,0,Unemployed,School,92894,40
+779,Anirudh Tripathi,36.0,Female,Mumbai,44101.0,8.0,0,1,Employed,Postgraduate,60362,40
+780,Yoshita Venkatesh,25.0,Female,Nagpur,36160.0,4.0,1,0,unknown,School,69543,20
+781,Yasti Barad,30.0,Male,Mumbai,12980.0,7.0,0,0,Unemployed,College,57953,50
+782,Raagini Kala,55.0,Female,Mumbai,15911.0,4.0,1,1,Employed,Postgraduate,71547,50
+783,Yamini Manne,18.0,Female,Mumbai,9065.0,3.0,1,1,Employed,College,60972,70
+784,Nachiket Tank,39.0,Male,Mumbai,37223.0,2.0,0,0,Self-Employed,College,7359,0
+785,Vedika Bandi,30.0,Female,Thane,9649.0,3.0,1,0,Unemployed,College,23849,60
+786,Jairaj Kadakia,48.0,Male,Mumbai,34255.0,8.0,1,1,Self-Employed,College,94287,60
+787,Wriddhish Sarna,58.0,Female,Nagpur,39110.0,8.0,1,1,unknown,College,89127,60
+788,Oliver Konda,38.0,Male,Mumbai,47628.0,2.0,1,0,Self-Employed,unknown,58449,20
+789,Aditya Atwal,39.0,Female,Pune,17700.0,0.0,1,1,unknown,College,61398,50
+790,Manthan Rege,27.0,Male,Pune,10756.0,3.0,0,0,unknown,College,63172,20
+791,Rahul@123,31.0,Female,Nagpur,20410.0,6.0,0,1,unknown,unknown,7438,30
+792,Vasatika Dalal,41.0,Male,Mumbai,16148.0,2.0,1,1,Employed,School,43582,50
+793,Zarna Datta,37.0,Female,Mumbai,8651.0,5.0,1,0,Self-Employed,Graduate,55050,40
+794,Ikbal Chad,30.0,Male,Mumbai,31304.0,5.0,1,0,Unemployed,Graduate,62979,40
+795,Tamanna Nori,27.0,Female,Mumbai,26089.0,4.0,1,1,Employed,Graduate,85863,50
+796,Inaya Choudhary,52.0,Female,Thane,44899.0,7.0,1,1,Employed,unknown,66796,60
+797,Aarnav Arya,35.0,Female,Mumbai,22966.0,2.0,0,0,Unemployed,School,65672,20
+798,Luke Nair,5.0,Female,Mumbai,38664.0,8.0,1,1,Employed,Postgraduate,40013,60
+799,Oviya Boase,25.0,Female,Nagpur,14704.0,10.0,0,1,Unemployed,unknown,54793,80
+800,Arin Gala,44.0,Male,Mumbai,27709.0,1.0,0,1,unknown,Postgraduate,69159,30
+801,Deepa Balan,26.0,Female,Mumbai,47613.0,2.0,0,0,unknown,Postgraduate,87695,0
+802,Veda Agarwal,55.0,Male,Thane,38692.0,10.0,0,1,Unemployed,unknown,99549,60
+803,Chaitaly Rattan,33.0,Female,Mumbai,24340.0,4.0,0,0,Unemployed,College,66681,20
+804,Meghana Shroff,28.0,Female,Mumbai,6954.0,1.0,1,1,Unemployed,School,17593,90
+805,Aarush Balan,53.0,Female,Thane,42233.0,7.0,1,0,Self-Employed,unknown,97570,30
+806,Riya Mangal,27.0,Female,Mumbai,10254.0,3.0,0,1,Unemployed,School,80634,70
+807,Qasim Saraf,21.0,Female,Mumbai,31496.0,3.0,1,1,Employed,Graduate,16416,50
+808,Priya%%%,36.0,Female,Nagpur,26089.0,9.0,0,0,unknown,unknown,24604,10
+809,Warhi Gade,40.0,Female,Thane,43408.0,7.0,0,1,Self-Employed,College,26759,40
+810,Ira Dhawan,39.0,Male,Navi Mumbai,38009.0,9.0,0,1,unknown,School,86485,40
+811,Rachana Dara,18.0,Female,Thane,0.0,10.0,1,0,Employed,Postgraduate,84646,50
+812,Kabir Kapoor,31.0,Male,Pune,26089.0,1.0,0,1,Unemployed,unknown,43753,50
+813,Nathan Pall,18.0,Female,Mumbai,20342.0,9.0,0,0,unknown,Graduate,54259,10
+814,Jonathan Chadha,55.0,Male,Navi Mumbai,40748.0,3.0,1,1,Self-Employed,Postgraduate,81198,50
+815,Bhavya Sekhon,42.0,Female,Thane,45671.0,7.0,0,0,unknown,unknown,17353,10
+816,Upkaar Joshi,20.0,Female,Mumbai,23852.0,3.0,1,1,Employed,College,9352,50
+817,Chaitaly Rai,39.0,Male,Thane,23693.0,10.0,1,0,Self-Employed,Graduate,62110,30
+818,Priya%%%,57.0,Female,Navi Mumbai,21248.0,7.0,0,0,Unemployed,unknown,60153,30
+819,Ladli Bumb,23.0,Male,Thane,0.0,4.0,0,0,Unemployed,College,24471,40
+820,Ojas Dhingra,28.0,Male,Mumbai,36397.0,4.0,1,1,Employed,Graduate,73965,50
+821,Victor Dash,22.0,Female,Mumbai,26089.0,9.0,0,0,Self-Employed,unknown,7503,10
+822,Azad Bobal,39.0,Male,Thane,16418.0,6.0,0,1,unknown,Graduate,44820,30
+823,Fiyaz Basu,57.0,Female,Mumbai,11439.0,2.0,0,0,Unemployed,unknown,81046,40
+824,Qabil Vasa,34.0,Male,Navi Mumbai,37107.0,2.0,0,1,Employed,unknown,57005,30
+825,Hemani Gera,56.0,Female,Mumbai,7192.0,7.0,0,1,Unemployed,College,48334,80
+826,Aisha##,24.0,Male,Mumbai,13320.0,5.0,1,0,unknown,unknown,75143,40
+827,Triveni Munshi,30.0,Male,Thane,16192.0,8.0,1,0,Unemployed,unknown,57346,50
+828,Barkha Maharaj,50.0,Female,Nagpur,20225.0,4.0,0,1,unknown,Postgraduate,55118,30
+829,Vaishnavi Saxena,59.0,Female,Mumbai,10950.0,5.0,0,0,unknown,Postgraduate,84747,20
+830,Mugdha Anand,53.0,Female,Mumbai,45224.0,9.0,1,0,unknown,Graduate,28596,30
+831,Elijah Bhatti,55.0,Female,Mumbai,18325.0,5.0,0,1,Employed,Postgraduate,63437,30
+832,Rishi Raja,53.0,Female,Nagpur,25283.0,1.0,0,1,Self-Employed,unknown,65571,30
+833,Xavier Naik,55.0,Female,Mumbai,49419.0,2.0,1,0,Unemployed,Postgraduate,94493,40
+834,Wridesh Hegde,57.0,Male,Pune,45538.0,8.0,1,0,unknown,Postgraduate,84381,30
+835,Jasmit Purohit,39.0,Female,Navi Mumbai,26089.0,1.0,1,0,unknown,College,88162,20
+836,Jairaj Kota,47.0,Male,Mumbai,3692.0,2.0,0,0,Self-Employed,College,75125,20
+837,Abhiram Das,45.0,Female,Mumbai,39425.0,10.0,1,0,unknown,College,87299,30
+838,Madhavi Bumb,40.0,Female,Mumbai,5533.0,9.0,0,1,Self-Employed,Postgraduate,14908,60
+839,Upma Gulati,29.0,Female,Mumbai,7032.0,4.0,1,0,Unemployed,Postgraduate,64543,60
+840,Vansha Sibal,59.0,Female,Mumbai,17513.0,10.0,1,0,Self-Employed,Postgraduate,39510,30
+841,David Thaman,22.0,Female,Mumbai,27725.0,2.0,0,0,Unemployed,Postgraduate,9651,20
+842,Oni Bhardwaj,31.0,Female,Nagpur,30278.0,5.0,0,1,unknown,Postgraduate,83117,30
+843,Daksha Suri,54.0,Male,Thane,22254.0,10.0,1,1,Employed,Postgraduate,75147,60
+844,Rohan Chandran,17.0,Female,Mumbai,47766.0,4.0,1,1,Employed,Graduate,43684,50
+845,Brinda Salvi,53.0,Male,Thane,26089.0,2.0,0,0,Self-Employed,Postgraduate,62752,0
+846,Yashodhara Brahmbhatt,40.0,Male,Pune,28823.0,1.0,1,1,unknown,unknown,55709,50
+847,Balveer Ramachandran,58.0,Female,Pune,16935.0,5.0,1,0,Employed,College,73362,20
+848,Nirja Chatterjee,19.0,Male,Pune,48287.0,4.0,1,1,Self-Employed,School,91832,50
+849,Eesha Chhabra,46.0,Male,Mumbai,3767.0,7.0,1,1,unknown,School,31960,80
+850,Manthan Goswami,52.0,Male,Thane,11042.0,8.0,1,1,Unemployed,Postgraduate,55695,100
+851,Lavanya Rout,50.0,Male,Mumbai,45359.0,6.0,1,1,Self-Employed,unknown,56820,50
+852,Aarini Srinivas,19.0,Male,Thane,23882.0,1.0,0,0,Self-Employed,College,55756,0
+853,Vyanjana Krishnamurthy,49.0,Male,Mumbai,17826.0,2.0,0,0,Self-Employed,Graduate,28716,0
+854,Rishi Desai,39.0,Male,Thane,26089.0,7.0,1,1,unknown,Postgraduate,31357,60
+855,Zaitra Viswanathan,20.0,Female,Mumbai,40017.0,7.0,0,0,Unemployed,unknown,40094,30
+856,Onveer Prakash,44.0,Female,Thane,39254.0,5.0,1,0,Self-Employed,Graduate,22077,20
+857,Faraj Misra,22.0,Male,Mumbai,49293.0,3.0,0,0,unknown,Postgraduate,63541,0
+858,Urvashi Bali,39.0,Female,Mumbai,19405.0,3.0,1,1,Employed,Graduate,52353,50
+859,Ayushman Walla,24.0,Male,Pune,21561.0,3.0,1,1,unknown,College,46681,50
+860,Ekaraj Dara,60.0,Male,Navi Mumbai,46591.0,9.0,0,0,Employed,School,80035,10
+861,Yamini Bhatia,38.0,Male,Thane,19926.0,5.0,1,1,Employed,School,36543,50
+862,Pallavi Devan,45.0,Male,Mumbai,31694.0,1.0,0,1,unknown,unknown,97808,30
+863,Praneel Bajwa,60.0,Female,Navi Mumbai,5133.0,2.0,0,0,Employed,School,23336,20
+864,Eiravati Verma,41.0,Male,Navi Mumbai,26089.0,6.0,1,1,unknown,unknown,94714,50
+865,Kashish Naidu,39.0,Female,Mumbai,9410.0,9.0,1,0,Unemployed,unknown,67242,70
+866,Urvi Sami,37.0,Female,Nagpur,40610.0,8.0,0,1,Self-Employed,School,76397,40
+867,Inaya Venkataraman,27.0,Male,Thane,24480.0,7.0,0,0,unknown,College,54080,10
+868,Yuvraj Merchant,42.0,Male,Mumbai,21812.0,8.0,0,1,Employed,Postgraduate,97355,40
+869,Irya Swamy,55.0,Female,Pune,8021.0,1.0,1,1,Unemployed,unknown,86767,90
+870,Shravya Ahuja,46.0,Male,Nagpur,41806.0,8.0,0,0,Employed,College,27256,10
+871,Ranveer Sami,23.0,Female,Mumbai,26089.0,5.0,1,1,Employed,unknown,75209,50
+872,Girish Konda,39.0,Male,Mumbai,39165.0,8.0,0,0,Self-Employed,Graduate,32688,10
+873,Kavya Bhattacharyya,59.0,Male,Nagpur,21509.0,9.0,0,0,Employed,College,82438,10
+874,Warda Seth,36.0,Female,Mumbai,29297.0,7.0,1,0,unknown,School,82561,30
+875,Sanya Pandey,29.0,Female,Nagpur,26390.0,6.0,1,0,Employed,Graduate,29873,20
+876,Praneel Aurora,49.0,Male,Thane,25883.0,2.0,0,1,Unemployed,unknown,73364,50
+877,Upma Chada,43.0,Female,Mumbai,20724.0,7.0,0,1,unknown,College,82367,40
+878,Shaurya Mammen,25.0,Female,Mumbai,21794.0,6.0,0,1,Unemployed,College,14524,50
+879,Jasmit Raghavan,22.0,Female,Thane,35969.0,2.0,0,1,Unemployed,School,65281,50
+880,Atharv Agrawal,34.0,Male,Mumbai,34110.0,9.0,0,1,unknown,unknown,41345,40
+881,Irya Oommen,55.0,Female,Mumbai,42372.0,0.0,0,1,Employed,Postgraduate,23144,30
+882,Rahul@123,39.0,Female,Nagpur,41037.0,5.0,1,0,Unemployed,unknown,22825,40
+883,Oeshi Chandra,39.0,Female,Pune,41978.0,3.0,0,0,Unemployed,Graduate,56725,20
+884,Irya Cherian,47.0,Female,Navi Mumbai,35449.0,10.0,1,1,unknown,unknown,13943,60
+885,Aadhya Wagle,60.0,Female,Mumbai,3633.0,3.0,1,0,Self-Employed,Postgraduate,82504,40
+886,Aahana Sastry,33.0,Male,Mumbai,31574.0,7.0,1,0,unknown,School,23001,30
+887,Benjamin Kashyap,22.0,Female,Nagpur,35926.0,10.0,1,0,unknown,College,43597,30
+888,Dalaja Kade,47.0,Female,Mumbai,21805.0,5.0,1,1,Employed,unknown,69905,50
+889,Kiaan Singhal,38.0,Male,Pune,46785.0,8.0,1,1,Employed,Postgraduate,16342,60
+890,Kritika Bhatia,39.0,Male,Mumbai,19467.0,3.0,0,0,Unemployed,College,96354,20
+891,Gaurang Karnik,39.0,Female,Pune,25974.0,3.0,1,1,unknown,Postgraduate,7329,50
+892,Oliver Shroff,25.0,Male,Mumbai,16164.0,7.0,0,0,Unemployed,College,62490,30
+893,Tanmayi Sha,33.0,Male,Thane,4863.0,2.0,0,0,unknown,unknown,73266,20
+894,Arya Bassi,33.0,Male,Mumbai,3810.0,1.0,1,0,Unemployed,College,20663,60
+895,Ronith Sachdeva,26.0,Female,Thane,36480.0,10.0,1,1,unknown,unknown,17901,60
+896,Hemang Bhargava,42.0,Male,Mumbai,47319.0,3.0,1,0,unknown,unknown,46469,20
+897,Saksham Maharaj,39.0,Male,Nagpur,19968.0,2.0,0,0,unknown,Postgraduate,82950,0
+898,Jacob Goswami,44.0,Female,Thane,45864.0,1.0,0,0,Unemployed,unknown,97447,20
+899,Madhav Salvi,17.0,Female,Mumbai,6903.0,6.0,0,1,Employed,Postgraduate,32951,50
+900,Rudra Mander,58.0,Female,Mumbai,30927.0,1.0,0,1,Unemployed,College,65289,50
+901,Yahvi Vig,48.0,Female,Thane,30922.0,7.0,0,0,Employed,College,80134,10
+902,Radhika Prashad,43.0,Male,Mumbai,9951.0,1.0,1,1,Employed,Graduate,56594,70
+903,Yashica Pradhan,38.0,Male,Mumbai,40864.0,7.0,0,0,Employed,College,96614,10
+904,Lopa Ahluwalia,24.0,Female,Mumbai,17238.0,7.0,1,0,unknown,School,30008,30
+905,Vincent Koshy,52.0,Female,Mumbai,31417.0,10.0,0,1,Employed,Graduate,88397,40
+906,Sachi Handa,29.0,Female,Mumbai,17780.0,9.0,0,0,unknown,Postgraduate,34970,10
+907,Jai Kalla,38.0,Female,Pune,8309.0,3.0,1,0,Employed,School,22396,40
+908,Ira Dhillon,54.0,Female,Navi Mumbai,17244.0,1.0,1,1,Self-Employed,School,64533,50
+909,Priya%%%,17.0,Female,Thane,38984.0,1.0,0,1,unknown,School,90245,30
+910,Orinder Kibe,5.0,Female,Pune,24373.0,9.0,0,0,Unemployed,Graduate,44377,30
+911,Girish Chaudhari,44.0,Male,Navi Mumbai,28009.0,7.0,0,0,unknown,Graduate,24585,10
+912,Hiral Mital,39.0,Male,Mumbai,30549.0,5.0,0,1,unknown,unknown,29500,30
+913,Elijah Mody,54.0,Female,Mumbai,49907.0,9.0,1,0,Unemployed,unknown,92023,50
+914,Shivani Nazareth,20.0,Female,Mumbai,4112.0,10.0,0,0,Self-Employed,unknown,99611,30
+915,Ekaraj Palla,24.0,Female,Mumbai,12330.0,7.0,1,1,unknown,unknown,35245,80
+916,Liam Ahuja,47.0,Female,Pune,45397.0,10.0,0,0,Employed,unknown,30897,10
+917,Ekaraj Ramachandran,25.0,Male,Mumbai,16100.0,5.0,1,1,Self-Employed,Graduate,99491,50
+918,Naksh Borah,52.0,Female,Navi Mumbai,3598.0,4.0,1,0,unknown,School,91908,40
+919,Devansh Jain,37.0,Female,Navi Mumbai,18124.0,4.0,0,1,unknown,School,10658,30
+920,Ganga Borde,31.0,Female,Pune,48046.0,1.0,0,0,unknown,Postgraduate,40624,0
+921,Omisha Mistry,39.0,Male,Thane,39481.0,4.0,0,1,Unemployed,School,86073,50
+922,Mekhala Tata,25.0,Male,Navi Mumbai,40194.0,8.0,1,0,Unemployed,unknown,85789,50
+923,Falan Walia,25.0,Male,Mumbai,39968.0,6.0,1,1,Employed,unknown,88159,50
+924,Onveer Choudhry,39.0,Female,Thane,19483.0,5.0,1,1,Employed,College,79818,50
+925,Yashawini Srinivas,56.0,Female,Pune,14907.0,5.0,1,1,Self-Employed,Graduate,58135,70
+926,Zarna Ramanathan,29.0,Female,Pune,12086.0,5.0,1,1,Employed,School,22077,70
+927,Jacob Batta,36.0,Female,Navi Mumbai,17970.0,5.0,0,1,Unemployed,unknown,95899,50
+928,Ansh Pau,39.0,Female,Mumbai,46129.0,2.0,0,0,Employed,Postgraduate,7531,0
+929,Liam Subramanian,48.0,Female,Thane,23902.0,7.0,1,0,Employed,Postgraduate,28748,30
+930,Oeshi Vig,51.0,Male,Navi Mumbai,0.0,6.0,0,0,Unemployed,School,79184,40
+931,Upma Bose,56.0,Male,Navi Mumbai,22648.0,10.0,1,0,Employed,Postgraduate,35664,30
+932,Kashvi Wali,49.0,Male,Mumbai,49892.0,8.0,0,0,unknown,Graduate,67572,10
+933,Raksha Karnik,19.0,Female,Pune,11962.0,10.0,0,1,unknown,Graduate,89997,60
+934,Manbir Prakash,56.0,Male,Thane,33261.0,9.0,0,1,Employed,College,8847,40
+935,Balendra Khanna,58.0,Male,Thane,10865.0,8.0,0,0,Employed,College,85811,30
+936,Bina Purohit,49.0,Female,Navi Mumbai,41856.0,6.0,0,0,Unemployed,Postgraduate,98035,20
+937,Hamsini Acharya,31.0,Female,Mumbai,26089.0,9.0,1,1,Unemployed,Graduate,89446,80
+938,Kai Srinivas,38.0,Female,Mumbai,15410.0,4.0,0,1,Unemployed,unknown,62610,50
+939,Chanakya Raju,39.0,Male,Mumbai,6374.0,8.0,0,0,Employed,Graduate,42968,30
+940,David Nori,33.0,Male,Mumbai,33302.0,8.0,0,1,unknown,Postgraduate,24944,40
+941,Fiyaz Pai,21.0,Male,Thane,14689.0,8.0,0,0,unknown,College,82001,30
+942,Radha Raju,57.0,Female,Thane,37263.0,8.0,0,0,Employed,unknown,20371,10
+943,Jairaj Halder,51.0,Female,Mumbai,26089.0,1.0,1,0,Unemployed,Graduate,64604,40
+944,Yochana Nori,19.0,Female,Mumbai,32533.0,4.0,1,1,Self-Employed,unknown,61134,50
+945,Arjun Sankar,32.0,Female,Navi Mumbai,39475.0,7.0,1,1,unknown,Postgraduate,30659,60
+946,Amruta Ray,36.0,Female,Thane,27528.0,2.0,1,0,Unemployed,Graduate,86076,40
+947,Ekani Gole,53.0,Female,Mumbai,27541.0,1.0,0,1,Employed,Graduate,57808,30
+948,Krishna Bobal,31.0,Female,Mumbai,21192.0,9.0,0,1,Employed,School,83258,40
+949,Qushi Sharma,54.0,Male,Mumbai,26237.0,3.0,1,1,Self-Employed,College,12380,50
+950,Brijesh Krishnan,36.0,Male,Mumbai,26089.0,10.0,1,0,Employed,College,99119,30
+951,Varsha Batta,27.0,Male,Navi Mumbai,39924.0,7.0,0,1,Unemployed,Graduate,47443,60
+952,Fitan Mani,51.0,Female,Thane,32656.0,2.0,0,1,unknown,Graduate,86840,30
+953,Anusha Sura,33.0,Male,Navi Mumbai,34453.0,3.0,1,0,unknown,Graduate,7472,20
+954,Abdul Randhawa,36.0,Male,Mumbai,28435.0,1.0,1,0,Unemployed,School,31640,40
+955,Varsha Ganesan,27.0,Female,Pune,46844.0,5.0,1,0,unknown,unknown,82329,20
+956,Maanav Roy,57.0,Male,Mumbai,27737.0,5.0,1,0,unknown,Graduate,52954,20
+957,Raghav Kadakia,60.0,Male,Mumbai,39128.0,5.0,1,1,Self-Employed,Graduate,18565,50
+958,Leena Goel,54.0,Female,Mumbai,40617.0,2.0,0,1,Self-Employed,unknown,23430,30
+959,Priya%%%,21.0,Male,Mumbai,8113.0,9.0,1,0,Self-Employed,unknown,84986,50
+960,Bhanumati Gera,24.0,Female,Navi Mumbai,44739.0,9.0,0,1,unknown,unknown,62283,40
+961,Irya Joshi,34.0,Male,Navi Mumbai,26089.0,8.0,0,1,Unemployed,Postgraduate,53902,60
+962,Forum Anne,36.0,Male,Mumbai,7278.0,3.0,0,0,Self-Employed,unknown,69353,20
+963,Eshana Dugar,27.0,Male,Mumbai,9614.0,4.0,1,0,Unemployed,College,10720,60
+964,Balhaar Brar,39.0,Female,Mumbai,33830.0,1.0,1,0,unknown,School,53803,20
+965,Aarini Dua,53.0,Female,Mumbai,42557.0,8.0,0,0,Employed,Postgraduate,81422,10
+966,Rishi Wali,57.0,Female,Mumbai,43221.0,8.0,1,0,Self-Employed,Graduate,68572,30
+967,Oliver Arora,36.0,Female,Thane,11000.0,5.0,0,1,Unemployed,Postgraduate,48415,70
+968,Chandani Kala,54.0,Female,Nagpur,34677.0,6.0,1,0,Unemployed,unknown,37302,40
+969,Krishna Shenoy,45.0,Female,Mumbai,0.0,4.0,0,1,Unemployed,unknown,78760,70
+970,Udyati Vohra,24.0,Male,Thane,37064.0,4.0,0,0,Unemployed,unknown,88074,20
+971,Jagrati Hayre,19.0,Female,Mumbai,26089.0,6.0,1,1,Self-Employed,Graduate,46791,50
+972,Oeshi Ghose,25.0,Female,Mumbai,26089.0,4.0,1,1,unknown,School,31543,50
+973,Indali Biswas,39.0,Female,Thane,5622.0,8.0,0,1,unknown,unknown,84188,60
+974,Warhi Bandi,60.0,Female,Navi Mumbai,12039.0,9.0,0,0,Self-Employed,Graduate,10517,30
+975,Zehaan Baria,43.0,Male,Mumbai,6074.0,1.0,1,0,Self-Employed,School,6052,40
+976,Advay Panchal,43.0,Female,Navi Mumbai,28351.0,10.0,1,0,unknown,Graduate,79806,30
+977,Jack Chandra,42.0,Male,Pune,23672.0,7.0,1,0,Unemployed,Postgraduate,85180,50
+978,Ira Hegde,41.0,Male,Mumbai,46271.0,3.0,0,0,unknown,Graduate,72642,0
+979,Prisha Bhardwaj,48.0,Female,Mumbai,42591.0,8.0,1,1,Employed,unknown,96622,60
+980,Jhalak Sule,57.0,Female,Mumbai,32944.0,4.0,1,1,Employed,Postgraduate,64835,50
+981,Nisha Modi,36.0,Female,Mumbai,22119.0,8.0,1,0,Unemployed,Postgraduate,12501,50
+982,Jeremiah Wadhwa,32.0,Female,Mumbai,44418.0,6.0,0,0,unknown,unknown,97804,0
+983,Adweta Sangha,31.0,Female,Thane,45792.0,3.0,0,0,Self-Employed,Graduate,94749,0
+984,Zaid Memon,33.0,Male,Navi Mumbai,48574.0,4.0,1,0,Unemployed,unknown,40129,40
+985,Nakul Pau,34.0,Female,Pune,15005.0,10.0,0,0,Unemployed,Postgraduate,47425,30
+986,Rachita Dyal,53.0,Male,Mumbai,48897.0,7.0,1,1,unknown,unknown,33762,60
+987,Eiravati Lad,49.0,Male,Mumbai,42906.0,8.0,1,0,Self-Employed,unknown,5792,30
+988,Rishi Chhabra,24.0,Male,Mumbai,26089.0,2.0,0,0,Unemployed,Postgraduate,95556,20
+989,Hritik Varghese,60.0,Female,Mumbai,48428.0,1.0,1,1,Unemployed,School,6208,70
+990,Hema Pillay,27.0,Male,Thane,26089.0,10.0,1,0,Unemployed,College,56276,50
+991,Advik Johal,30.0,Male,Mumbai,3174.0,9.0,1,1,unknown,School,28029,80
+992,Veer Kohli,17.0,Male,Mumbai,43014.0,6.0,1,1,Unemployed,Graduate,56781,70
+993,Aradhana Uppal,31.0,Female,Mumbai,26089.0,9.0,0,1,Employed,School,54144,40
+994,Nandini Maharaj,40.0,Female,Thane,31070.0,7.0,1,0,Self-Employed,unknown,35907,30
+995,Rishi Comar,44.0,Male,Mumbai,32481.0,1.0,1,1,Employed,unknown,29988,50
+996,Amara Dhaliwal,42.0,Female,Thane,43496.0,9.0,0,0,Employed,Postgraduate,13362,10
+997,Aisha##,39.0,Male,Nagpur,4982.0,1.0,0,1,unknown,Postgraduate,22934,50
+998,Jagat Contractor,51.0,Female,Thane,21629.0,2.0,0,1,unknown,Postgraduate,22417,30
+999,Mitali Naidu,39.0,Male,Nagpur,33645.0,10.0,1,1,Unemployed,College,80813,80
+1000,Nisha Pingle,60.0,Female,Mumbai,32070.0,9.0,1,0,Employed,School,74688,30
